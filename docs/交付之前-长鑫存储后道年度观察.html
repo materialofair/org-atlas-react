@@ -1,0 +1,1753 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101211"><title>交付之前｜长鑫存储后道年度观察</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%}body{background:#101211;color:#f1ecdF;font-family:"Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}button,a,input{font:inherit}button{cursor:pointer}button{color:inherit;background:none;border:0}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--accent,#e49459);outline-offset:4px}button:disabled{opacity:.29;cursor:default}
+:root{--serif:"Songti SC","STSong","Noto Serif CJK SC","SimSun",Georgia,serif;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;--margin:clamp(24px,4.4vw,85px)}
+#show,dialog{--bg:#111311;--ink:#f0ebe1;--dim:#b9b7a9;--muted:#a4a398;--line:rgba(216,207,181,.23);--accent:#ffad70;--accent2:#d08853;--accentink:#1e150e;color:var(--ink)}
+#show[data-theme=paper]{--bg:#eae7db;--ink:#222b27;--dim:#425146;--muted:#536157;--line:rgba(35,55,43,.24);--accent:#995022;--accent2:#8b4c25;--accentink:#fff8e8}
+#show[data-theme=blue]{--bg:#101b23;--ink:#e6edf0;--dim:#b8c9d0;--muted:#a7bcc4;--line:rgba(155,189,208,.25);--accent:#95e1e9;--accent2:#6bb8c6;--accentink:#16282c}
+#show{min-height:100svh;height:100dvh;display:grid;grid-template-rows:clamp(61px,8.6vh,88px) minmax(0,1fr) clamp(64px,9.4vh,92px);background:var(--bg);isolation:isolate;transition:background-color .52s ease,color .42s ease;overflow:hidden}
+.chrome{display:flex;align-items:center;justify-content:space-between;margin-inline:var(--margin);position:relative;z-index:4}.head{border-bottom:1px solid var(--line);gap:16px}.mast,.tools,.transport,.position{display:flex;align-items:center}.mast{gap:13px;white-space:nowrap}.mast svg{color:var(--accent);width:29px}.mast b{font:800 23px/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:-1.1px}.mast .sep,.vline{height:17px;width:1px;background:var(--line);margin:0 2px}.mastname{font-size:13px;letter-spacing:.14em;font-weight:550}.tools{gap:8px}.tools button,.transport button,.dialoghead button{min-height:40px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:3px;padding:0 10px}.tools button,.transport button{color:var(--dim);font-size:12px;font-weight:500}.tools button:hover,.transport button:not(:disabled):hover,.dialoghead button:hover{background:color-mix(in srgb,var(--ink) 9%,transparent);color:var(--ink)}i[data-i]{font-style:normal;line-height:0;display:inline-flex}i[data-i] svg{width:17px;height:17px}.foot{border-top:1px solid var(--line);gap:clamp(16px,3vw,65px)}.position{gap:9px;font-family:var(--mono);white-space:nowrap;color:var(--muted);font-size:12px}.position strong{color:var(--ink);font-size:19px}.position b{font:500 12px/1.3 "PingFang SC",sans-serif;color:var(--dim);padding-left:11px}.slash{color:var(--accent)}#scrub{flex:1;display:flex;align-items:center;gap:5px;max-width:530px}#scrub button{flex:1;height:38px;padding:0;position:relative}#scrub button::before{position:absolute;content:"";height:2px;top:calc(50% - 1px);inset-inline:0;background:var(--line);transition:background .35s}#scrub button.past::before{background:var(--accent2);opacity:.55}#scrub button[aria-current=step]::before{height:4px;top:calc(50% - 2px);background:var(--accent)}#scrub button:hover::before{background:var(--ink)}.transport{gap:7px}.transport .step{border:1px solid var(--line);border-radius:50%;width:39px;min-height:39px;padding:0}.transport .vline{margin:0 7px}
+#stage{min-height:0;position:relative;outline:none;overflow:hidden}.scene{position:absolute;inset:0;overflow-x:hidden;overflow-y:auto;scrollbar-width:thin;padding:clamp(21px,4vh,52px) var(--margin);display:grid;align-content:center}.scene.enter{animation:sceneIn .63s cubic-bezier(.2,.72,.15,1) both}.scene.enter .copy>*{animation:rise .67s cubic-bezier(.19,.79,.19,1) backwards}.scene.enter .copy>:nth-child(2){animation-delay:.045s}.scene.enter .copy>:nth-child(3){animation-delay:.085s}.scene.enter .copy>:nth-child(4){animation-delay:.12s}.scene.enter .artbox{animation:reveal .79s cubic-bezier(.19,.75,.23,1) both}.scene.back{--slide-dir:-1}.scene.outgoing{pointer-events:none;animation:sceneOut .36s ease forwards;z-index:-1}.split{display:grid;grid-template-columns:minmax(0,.89fr) minmax(0,1.24fr);align-items:center;gap:clamp(24px,4vw,78px);min-height:0}.copy{position:relative;z-index:2;min-width:0}.meta,.figcap,.knum,.micro{font:500 11px/1.5 var(--mono),"PingFang SC",sans-serif;letter-spacing:.09em}.meta{display:flex;gap:11px;align-items:center;color:var(--accent);margin-bottom:clamp(15px,3vh,32px)}.meta::before{content:"";width:29px;height:2px;background:var(--accent)}h1,h2,h3,p,figure{margin:0}h1,h2{font-family:var(--serif);font-weight:650;letter-spacing:-.055em;line-height:1.17;text-wrap:balance}.scene h2{font-size:clamp(42px,min(4.95vw,8vh),92px)}.scene h2 .line{display:block}.lede{color:var(--dim);font-size:clamp(15px,min(1.37vw,2.52vh),23px);line-height:1.75;max-width:34em;margin-top:clamp(15px,2.8vh,30px);text-wrap:pretty}.figure{position:relative;min-width:0}.artbox{position:relative;width:100%;height:clamp(260px,53vh,700px);isolation:isolate}.artbox canvas{height:100%;width:100%;display:block;position:absolute;inset:0}.figcap{border-top:1px solid var(--line);padding-top:10px;margin-top:5px;display:flex;justify-content:space-between;gap:15px;color:var(--muted);letter-spacing:.035em}.figcap span:last-child{white-space:nowrap}.kicker{font-family:var(--mono);font-size:11px;letter-spacing:.09em;color:var(--muted)}.graphicdark{background:#111713;--ink:#f0ebe0;--muted:#c0bcb0;--accent:#f1ad76;--line:#595e4e;color:var(--ink);padding:12px clamp(14px,1.6vw,32px)}.blueprint{background-color:#101e28;background-image:linear-gradient(#435d6819 1px,transparent 1px),linear-gradient(90deg,#435d6819 1px,transparent 1px);background-size:28px 28px}.target{position:absolute;width:12px;height:12px;opacity:.55;color:var(--accent);pointer-events:none}.target::before,.target::after{content:"";position:absolute;background:currentColor}.target::before{width:12px;height:1px;top:6px}.target::after{width:1px;height:12px;left:6px}.t1{left:0;top:3%}.t2{right:0;top:3%}.t3{left:0;bottom:4%}.t4{right:0;bottom:4%}
+.hero{background:radial-gradient(ellipse at 78% 53%,#b6825125,transparent 47%),radial-gradient(ellipse at 15% 80%,#b6825108,transparent 38%)}.hero::before{content:"";inset:0;position:absolute;pointer-events:none;background-image:radial-gradient(#d5b68d43 .7px,transparent .8px);background-size:23px 23px;mask-image:linear-gradient(90deg,transparent 30%,#0005 68%,transparent)}.hero .split{grid-template-columns:minmax(0,.86fr) minmax(0,1.25fr);gap:clamp(14px,2vw,35px)}.hero .meta{margin-bottom:clamp(21px,4.2vh,49px)}.hero h1{font-size:clamp(69px,min(7.6vw,13vh),150px);line-height:1.14;white-space:nowrap;letter-spacing:-.08em}.heroline{font-size:clamp(21px,2.13vw,36px);font-family:var(--serif);font-weight:550;margin-top:.65em;letter-spacing:.075em}.hero .lede{font-size:clamp(15px,1.22vw,22px);max-width:26em}.cta{display:inline-flex;align-items:center;gap:22px;padding:13px 21px;margin-top:clamp(22px,4.3vh,52px);color:var(--accentink);background:var(--accent);border:1px solid transparent;border-radius:2px;font-weight:650;font-size:14px;transition:transform .25s,filter .25s}.cta:hover{filter:brightness(1.09);transform:translateX(3px)}.hero .artbox{height:clamp(270px,56vh,720px)}.hero .figure::before{content:"";position:absolute;height:72%;aspect-ratio:1;left:50%;top:44%;transform:translate(-50%,-50%);border:1px solid #bf9a6925;border-radius:50%;box-shadow:0 0 0 13px #d8995506,0 0 0 14px #d8995514}
+.arttop{position:absolute;top:7%;left:3.5%;color:var(--muted);font:10px/1.5 var(--mono);letter-spacing:.12em;z-index:1}.hero .figcap{margin-inline:3%;border-color:#d9b88c39}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:clamp(14px,2.6vh,31px)}.tabs button,.replay{border:1px solid var(--line);padding:8px 13px;font-size:13px;color:var(--dim);border-radius:2px}.tabs button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--accentink);font-weight:650}.tabs button:hover,.replay:hover{border-color:var(--accent)}.stations{display:grid;margin-top:clamp(16px,3vh,34px)}.stations button{display:grid;grid-template-columns:37px 1fr 30px;align-items:center;text-align:left;gap:6px;border-top:1px solid var(--line);padding:clamp(7px,1.1vh,16px) 0;font-size:clamp(16px,1.36vw,25px);color:var(--dim)}.stations button:last-child{border-bottom:1px solid var(--line)}.stations .knum{color:var(--muted);letter-spacing:.05em}.stations button[aria-pressed=true]{color:var(--accent);font-weight:650}.stations button[aria-pressed=true] .knum{color:var(--accent)}.stations b{font:500 14px var(--mono);text-align:right}.station-info{font-size:clamp(14px,1.12vw,20px);line-height:1.65;margin-top:12px;min-height:3.3em;color:var(--dim)}.routeblock{padding:clamp(18px,3vw,42px);border:1px solid var(--line);background-color:#10212b}.rSVG{width:100%;height:auto;display:block}.rSVG text{font-family:"PingFang SC","Microsoft YaHei",sans-serif}.routeblock .figcap{border-color:#486372}.route-note{margin-top:18px;border-left:2px solid var(--accent);padding-left:14px;font-size:clamp(14px,1.12vw,19px);color:var(--dim);line-height:1.65;max-width:33em}.routeblock .micro{color:#a9c8d2}
+.number{font-family:"Helvetica Neue",Arial,sans-serif;letter-spacing:-.074em;font-weight:440;font-variant-numeric:tabular-nums;line-height:.92}.bignum{font-size:clamp(67px,min(8.2vw,14.3vh),148px);margin:clamp(14px,2vh,25px) 0 0}.bignum em{font:550 clamp(17px,1.5vw,26px)/1.2 "PingFang SC",sans-serif;letter-spacing:.02em;margin-left:12px}.ballcopy .lede,.heatcopy .lede{font-size:clamp(15px,1.23vw,22px);margin-top:13px}.ballrange{display:flex;align-items:center;gap:13px;padding:8px 0;margin-top:4px;color:var(--dim);font-size:12px}.ballrange input{min-width:30px;flex:1;accent-color:var(--accent);cursor:ew-resize}.ballfig .artbox{height:clamp(225px,46vh,650px);cursor:grab;touch-action:pan-y}.ballfig .artbox:active{cursor:grabbing}.thermal{background:radial-gradient(ellipse at 74% 55%,#9e4b2429,transparent 53%)}.thermal .artbox{height:clamp(230px,49vh,650px)}.thermal .bignum{color:var(--accent)}.thermal .bignum small{font:500 .26em var(--serif);margin-right:7px}.rangeend{display:flex;justify-content:space-between;gap:15px;font:11px/1.6 var(--mono),"PingFang SC",sans-serif;color:var(--muted);margin-top:0}
+.topline{display:flex;align-items:end;justify-content:space-between;gap:5vw}.topline .lede{max-width:29em;margin:0}.fullwrap{width:100%;max-width:2000px;margin:auto}.journey .topline h2,.capital .topline h2,.history .topline h2{font-size:clamp(38px,4.5vw,84px)}.journey .topline .lede{max-width:26em}.phasegrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3.4vw,65px);margin:clamp(24px,5.8vh,75px) 0 0}.phase{border-top:1px solid var(--line);padding-top:13px}.phase time,.ledger-date{color:var(--accent);font:500 clamp(14px,1.38vw,24px)/1.4 var(--mono)}.phase h3{font:600 clamp(24px,2.7vw,45px)/1.4 var(--serif);margin:8px 0}.phase p{font-size:clamp(14px,1.15vw,21px);line-height:1.65;color:var(--dim);max-width:25em}.phase svg{width:100%;height:clamp(95px,17.5vh,225px);margin:8px 0;color:var(--accent);display:block}.phasegraph{stroke-dasharray:6 13;animation:flow 3s linear infinite}
+.capgrid{display:grid;grid-template-columns:.78fr 1.3fr;gap:clamp(30px,6.5vw,135px);align-items:center;margin-top:clamp(20px,4vh,55px)}.capstat .number{font-size:clamp(92px,min(12vw,20vh),208px)}.capstat b{font-size:clamp(23px,2.2vw,41px);margin-left:10px;white-space:nowrap}.capstat small{display:block;color:var(--dim);font-size:clamp(15px,1.3vw,23px);margin-top:8px}.capstat p{margin-top:clamp(13px,2vh,27px);line-height:1.65;color:var(--dim);font-size:clamp(13px,1.03vw,19px);max-width:26em}.bars{display:flex;height:clamp(48px,9vh,105px);gap:2px;margin-bottom:17px}.bars span{height:100%;transition:opacity .25s}.budgetrows{display:grid;grid-template-columns:1fr;gap:1px}.budgetrows button{display:grid;grid-template-columns:13px 1fr auto;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:clamp(6px,.9vh,13px) 0;text-align:left;font-size:clamp(13px,1.2vw,22px)}.budgetrows i{width:9px;height:9px;border-radius:1px}.budgetrows strong{font:550 1em var(--mono)}.budgetrows button[aria-pressed=true]{color:var(--accent);font-weight:650}.budgetdetail{font-size:clamp(13px,1.03vw,18px);color:var(--dim);line-height:1.6;margin-top:13px;min-height:3.2em}
+.ledger{display:flex;flex-direction:column;margin-top:clamp(15px,3.1vh,38px)}.ledger button{border-top:1px solid var(--line);display:flex;gap:15px;align-items:center;justify-content:space-between;padding:clamp(6px,.9vh,13px) 0;text-align:left;color:var(--dim);font-size:clamp(13px,1.12vw,20px)}.ledger button:last-child{border-bottom:1px solid var(--line)}.ledger button[aria-pressed=true]{color:var(--accent)}.ledger time{font:500 12px/1.4 var(--mono);color:var(--muted)}.ledger button[aria-pressed=true] time{color:var(--accent)}.event-card{margin-top:15px;min-height:3.3em;color:var(--dim);line-height:1.65;font-size:clamp(14px,1.16vw,20px)}.history .artbox,.ending .artbox{height:clamp(240px,50vh,650px)}.ending h2{font-size:clamp(44px,min(6vw,9vh),108px)}.ending{background:radial-gradient(ellipse at 75% 45%,#54747c20,transparent 49%)}.endActions{display:flex;gap:10px;align-items:center;margin-top:clamp(15px,3vh,38px)}.endActions .cta{margin:0}.replay{display:inline-flex;gap:8px;align-items:center}
+dialog{border:1px solid #52605a;box-shadow:0 30px 100px #0009;max-width:min(720px,calc(100vw - 24px));width:690px;max-height:85dvh;padding:0;color:#eee9df;background:#17201e;overscroll-behavior:contain;border-radius:4px}dialog::backdrop{background:#06100ed9;backdrop-filter:blur(5px)}dialog[open]{animation:modalIn .22s ease}.dialoghead{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 25px;border-bottom:1px solid #a5b1a744;position:sticky;top:0;background:#17201e;z-index:1}.dialoghead span{color:#c3ccc2;font-size:13px}.dialoghead button{width:38px;color:#fff}.dialogbody,#dialogBody{padding:18px 26px 26px}dialog h2{font-size:clamp(26px,3.5vw,41px);margin-bottom:12px}dialog h3{font-size:14px;color:#e4b082;margin:20px 0 7px}dialog p{color:#d0d5cd;font-size:15px;line-height:1.8}dialog a{color:#ffcf99;text-underline-offset:3px;font-size:14px}dialog ul{padding-left:1.2em}dialog li{margin:.7em 0}.toclist{display:grid}.toclist button{display:grid;grid-template-columns:32px 1fr auto;align-items:center;gap:12px;text-align:left;border-top:1px solid #a8b3a733;padding:11px 0;font-size:16px}.toclist button[aria-current=page]{color:#ffc290}.toclist small,.keys{font:12px/1.6 var(--mono),"PingFang SC",sans-serif;color:#b8c5ba}.toclist em{font-size:11px;font-style:normal;color:#adb7ad}.keys{margin-top:15px}.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@keyframes sceneIn{from{opacity:.04;transform:translateX(calc(var(--slide-dir,1)*12px))}to{opacity:1;transform:none}}@keyframes sceneOut{to{opacity:0;transform:scale(.99)}}@keyframes rise{from{opacity:.1;transform:translateY(13px)}to{opacity:1;transform:none}}@keyframes reveal{from{opacity:.25;clip-path:inset(0 0 0 6%)}to{opacity:1;clip-path:inset(0)}}@keyframes flow{to{stroke-dashoffset:-57}}@keyframes modalIn{from{opacity:.3;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media(min-width:1800px){.split,.fullwrap{max-width:2100px;width:100%;margin-inline:auto}}
+@media(max-width:900px){.split,.hero .split{gap:22px}.mastname{letter-spacing:.04em}.topline{align-items:start}.topline .lede{max-width:23em}.transport{gap:4px}.position b{padding-left:3px}.tools{gap:1px}.tabs button{padding:7px 10px}}
+@media(max-width:760px) and (orientation:portrait),(max-width:580px){:root{--margin:clamp(16px,5vw,32px)}#show{grid-template-rows:55px minmax(0,1fr) 57px}.mast{gap:7px}.mast svg{width:23px}.mast b{font-size:19px}.mastname{font-size:11px;letter-spacing:.02em}.mast .sep{height:14px}.tools button{padding:0 7px;min-width:33px;min-height:40px}.tools button span{display:none}.tools i[data-i] svg{width:17px}.foot{gap:11px}.position{gap:4px;font-size:10px}.position strong{font-size:16px}.position b{display:none}#scrub{gap:3px}.transport{gap:5px}.transport .step{min-height:31px;width:31px}.transport #auto{padding:0 3px;min-height:32px}.transport #auto span,.transport .vline{display:none}.scene{display:block;padding:20px var(--margin)}.split,.hero .split,.capgrid{display:flex;flex-direction:column;align-items:stretch;gap:21px}.copy{width:100%}.hero{display:flex;justify-content:center;flex-direction:column;min-height:0}.hero .split{gap:10px}.meta,.hero .meta{font-size:10px;margin-bottom:11px;gap:8px}.meta::before{width:20px}.hero h1{font-size:clamp(56px,14.8vw,91px)}.heroline{font-size:clamp(20px,5.7vw,30px);margin-top:5px}.hero .lede{font-size:14px;margin-top:11px;max-width:30em}.cta{padding:9px 15px;font-size:12px;margin-top:15px;gap:14px}.hero .artbox{height:clamp(170px,32vh,320px)}.artbox,.history .artbox,.ending .artbox,.thermal .artbox,.ballfig .artbox{height:clamp(185px,32vh,320px)}.scene h2,.journey .topline h2,.capital .topline h2,.history .topline h2{font-size:clamp(34px,8.8vw,54px)}.scene h2 .line{display:inline}.lede,.ballcopy .lede,.heatcopy .lede{font-size:14px;line-height:1.6;margin-top:9px}.figure{width:100%}.arttop{font-size:8px}.figcap{font-size:9px;gap:6px;padding-top:6px}.figcap span:last-child{white-space:normal;text-align:right}.stations{grid-template-columns:1fr 1fr;column-gap:13px;margin-top:12px}.stations button{font-size:14px;padding:8px 0;grid-template-columns:25px 1fr 16px}.stations button:nth-last-child(2){border-bottom:1px solid var(--line)}.station-info,.event-card{font-size:13px;margin-top:9px;min-height:2.8em}.graphicdark{padding:5px 12px 9px}.tabs,.ledger{margin-top:13px}.route-note{margin-top:12px;font-size:13px}.routeblock{padding:13px}.routeblock svg{max-height:28vh}.bignum{font-size:65px;margin-top:10px}.bignum em{font-size:17px}.ballrange{font-size:11px}.tabs button{font-size:12px}.topline{display:block}.topline .lede{margin-top:9px;max-width:100%;font-size:14px}.phasegrid{display:flex;flex-direction:column;gap:16px;margin:17px 0 0}.phase{display:grid;grid-template-columns:1fr 1.3fr;column-gap:14px;align-items:center;padding-top:8px}.phase time{font-size:12px;grid-column:2;grid-row:1}.phase h3{font-size:19px;grid-column:2;grid-row:2;margin:1px 0}.phase p{font-size:12px;line-height:1.5;grid-column:2;grid-row:3}.phase svg{grid-column:1;grid-row:1 / 4;height:80px;margin:0}.capgrid{margin-top:15px;gap:14px}.capstat .number{font-size:77px}.capstat small{font-size:14px;display:inline;margin-left:8px}.capstat b{font-size:22px;margin-left:5px}.capstat p{font-size:13px;margin-top:6px;max-width:100%}.bars{height:38px;margin-bottom:7px}.budgetrows button{font-size:13px;padding:6px 0}.budgetdetail{font-size:12px;margin-top:7px}.ledger button{font-size:13px;padding:6px 0}.ledger time{font-size:11px}.ending .split{gap:17px}.endActions{gap:8px}.replay{font-size:12px;padding:8px 10px}.dialoghead{padding:6px 16px}#dialogBody{padding:15px 17px 22px}.toclist button{padding:9px 0;font-size:14px}}
+@media(max-height:680px) and (min-width:761px){#show{grid-template-rows:48px minmax(0,1fr) 48px}.scene{padding-block:12px}.meta,.hero .meta{margin-bottom:12px}.scene h2{font-size:40px}.hero h1{font-size:77px}.lede{font-size:15px}.hero .artbox{height:54vh}.artbox{height:48vh}.split{gap:3vw}.bignum{font-size:64px}.phasegrid{margin-top:20px}.capgrid{margin-top:12px}.stations button{padding:6px 0}.capstat .number{font-size:90px}.phase svg{height:15vh}}
+@media(max-height:610px) and (orientation:portrait){.hero{display:block}.hero .artbox{height:150px}}
+@media(max-height:470px) and (orientation:landscape){#show{grid-template-rows:40px minmax(0,1fr) 43px}.scene{display:block;padding-block:12px}.scene h2,.journey .topline h2,.capital .topline h2{font-size:29px}.hero h1{font-size:48px}.heroline{font-size:19px;margin-top:5px}.hero .meta,.meta{margin-bottom:6px;font-size:9px}.hero .lede,.lede,.ballcopy .lede,.heatcopy .lede{font-size:12px;margin-top:6px}.hero .artbox,.artbox,.history .artbox,.ending .artbox,.thermal .artbox,.ballfig .artbox{height:48vh;min-height:130px}.cta{margin-top:8px;padding:7px 12px;font-size:12px}.tabs,.stations,.ledger,.phasegrid{margin-top:5px}.stations button,.ledger button{padding:3px 0;font-size:12px}.station-info,.event-card,.route-note{font-size:11px;margin-top:4px}.bignum{font-size:43px;margin-top:6px}.routeblock{padding:6px}.rSVG{max-height:44vh}.transport .step{width:31px;min-height:31px}.budgetdetail,.phase p{font-size:11px}.bars{height:29px;margin-bottom:6px}.budgetrows button{padding:3px 0;font-size:12px}.capstat .number{font-size:63px}.phase h3{font-size:18px}.phase svg{height:14vh}.split{gap:15px}.phasegrid{gap:15px}.history .split,.ending .split{align-items:start}.figcap{font-size:9px}.endActions{margin-top:8px}.scene{align-content:start}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
+.passage{position:absolute;inset:0;pointer-events:none;color:var(--accent);z-index:3;overflow:hidden;animation:tracecut .68s ease-in-out both}.passage svg{width:100%;height:100%;transform:scaleX(var(--sweep-dir));opacity:.45}.dimm{position:absolute;width:100%;height:100%}button[hidden]{display:none!important}
+@keyframes tracecut{0%{clip-path:polygon(-24% 0,-24% 0,-42% 100%,-42% 100%);opacity:0}24%{opacity:.7}78%{opacity:.5}100%{clip-path:polygon(145% 0,111% 0,95% 100%,130% 100%);opacity:0}}
+.scene{touch-action:pan-y pinch-zoom}
+#sound[aria-pressed=true]{color:var(--accent)}
+@media(max-width:355px){.mast .sep{display:none}.mastname{letter-spacing:0;font-size:10px}.tools{gap:0}.tools button{min-width:29px;padding:0 5px}.head{gap:6px}}
+.metriclabel{font-size:clamp(14px,1.45vw,23px);font-weight:550;color:var(--accent);margin-top:9px}.thermal .lede{max-width:27em}
+@media(max-width:760px){.metriclabel{margin-top:4px;font-size:13px}}
+
+</style></head>
+<body>
+<div id="show" data-theme="carbon">
+<header class="chrome head"><div class="mast"><svg viewBox="0 0 34 34" width="32" height="32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="m2.5 15 14.5-8 14.5 8-14.5 8z"/><path d="m2.5 19 14.5 8 14.5-8M2.5 23l14.5 8 14.5-8"/><path d="m10 15 7-3.8 7 3.8-7 3.8z"/></g></svg><b>CXMT</b><span class="sep"></span><span class="mastname">后道年度观察</span></div><div class="tools"><button id="toc" aria-label="目录" aria-haspopup="dialog"><i data-i="grid"></i><span>目录</span></button><button id="notes" aria-label="讲稿与出处" aria-haspopup="dialog"><i data-i="book"></i><span>讲稿与出处</span></button><button id="sound" class="icon-only" title="开启转场音效（S）" aria-label="开启转场音效" aria-pressed="false"><i data-i="mute"></i></button><button id="full" class="icon-only" title="全屏（F）" aria-label="全屏"><i data-i="full"></i></button></div></header>
+<main id="stage" tabindex="-1" aria-label="当前演示页"></main>
+<footer class="chrome foot"><div class="position"><strong id="current">01</strong><span class="slash">/</span><span id="total">09</span><b id="sectionName">序幕</b></div>
+<nav id="scrub" aria-label="场景导航"></nav><div class="transport"><button id="auto" title="自动放映（A）" aria-label="自动放映" aria-pressed="false"><i data-i="play"></i><span>自动放映</span></button><span class="vline"></span><button id="prev" class="step" title="上一幕（←）" aria-label="上一幕"><i data-i="left"></i></button><button id="next" class="step" title="下一幕（→）" aria-label="下一幕"><i data-i="right"></i></button></div></footer>
+</div>
+<dialog id="panel"><div class="dialoghead"><span id="panelKind">目录</span><button id="close" title="关闭（Esc）" aria-label="关闭"><i data-i="close"></i></button></div><div id="dialogBody"></div></dialog>
+<div class="sr" aria-live="polite" id="announce"></div>
+<script>
+/* Procedural semiconductor plates. All geometry uses package-plane coordinates. */
+window.CXArt = (() => {
+  const tau = Math.PI * 2;
+  const cache = new Map();
+  const views = {
+    hero:  { yaw: .57, pitch: .52, width: 330, height: 238, cy: -22 },
+    wafer: { yaw: -.26, pitch: .71, width: 300, height: 224, cy: -1 },
+    stack: { yaw: .60, pitch: .46, width: 309, height: 245, cy: 37 },
+    test:  { yaw: -.40, pitch: .58, width: 313, height: 239, cy: 23 },
+    final: { yaw: -.55, pitch: .69, width: 293, height: 218, cy: -7 }
+  };
+  const random = (a, b = 0) => {
+    const n = Math.sin(a * 57.319 + b * 41.73 + 8.28) * 43758.545;
+    return n - Math.floor(n);
+  };
+  function poly(c, points, fill, stroke, weight = .5, close = true) {
+    c.beginPath();
+    c.moveTo(...points[0]);
+    for (let i = 1; i < points.length; i++) c.lineTo(...points[i]);
+    if (close) c.closePath();
+    if (fill) { c.fillStyle = fill; c.fill(); }
+    if (stroke) { c.strokeStyle = stroke; c.lineWidth = weight; c.stroke(); }
+  }
+  function line(c, points, color, weight = .5) {
+    poly(c, points, null, color, weight, false);
+  }
+  function gradient(c, p, q, stops) {
+    const g = c.createLinearGradient(...p, ...q);
+    for (const [at, color] of stops) g.addColorStop(at, color);
+    return g;
+  }
+  function setup(scene) {
+    const v = views[scene], a = Math.cos(v.yaw), b = Math.sin(v.yaw);
+    const P = (x, y, z = 0) => [x * a - y * b, (x * b + y * a) * v.pitch - z];
+    return { v, P, rect: (x,y,w,h,z=0) => [P(x,y,z),P(x+w,y,z),P(x+w,y+h,z),P(x,y+h,z)] };
+  }
+  function disc(c, p, rx, ry, fill) {
+    c.beginPath(); c.ellipse(p[0], p[1], rx, ry, 0, 0, tau); c.fillStyle = fill; c.fill();
+  }
+  function halo(c, x, y, rx, ry, hot, middle = 'rgba(191,86,28,.05)') {
+    c.save(); c.translate(x,y); c.scale(rx,ry);
+    const g = c.createRadialGradient(0,0,0,0,0,1);
+    g.addColorStop(0,hot); g.addColorStop(.47,middle); g.addColorStop(1,'rgba(160,77,33,0)');
+    disc(c,[0,0],1,1,g); c.restore();
+  }
+  function box(c,s,x,y,w,h,z,d,top,sideA,sideB,edge) {
+    const a=s.rect(x,y,w,h,z), b=s.rect(x,y,w,h,z-d);
+    // The closest Y wall is visible across every plate. X changes with the plate rotation.
+    const nearX=s.v.yaw>=0 ? [1,2] : [3,0];
+    const faces=[[3,2,sideB],[...nearX,sideA]];
+    for(const [i,j,color] of faces){
+      poly(c,[a[i],a[j],b[j],b[i]],color);
+      line(c,[b[i],b[j]],'rgba(225,172,123,.33)',.48);
+    }
+    poly(c,a,top,edge,.6);
+  }
+  function transformed(x,y,k) {
+    if (k===0) return [x,y];
+    if (k===1) return [-y,x];
+    if (k===2) return [-x,-y];
+    return [y,-x];
+  }
+  function planeTrace(c,s,points,z,color,weight=.5) {
+    line(c,points.map(([x,y])=>s.P(x,y,z)),color,weight);
+  }
+  function substrate(c,s,r,z,d) {
+    const top=gradient(c,s.P(-r,-r,z),s.P(r,r,z),[[0,'#393b35'],[.23,'#4b4637'],[.54,'#302e27'],[.85,'#272825'],[1,'#4c4333']]);
+    box(c,s,-r,-r,2*r,2*r,z,d,top,'#3b2a20','#241d1c','#c09d6a');
+    for(let step=2;step<d;step+=3.3) {
+      const side=s.v.yaw>=0?r:-r;
+      planeTrace(c,s,[[side,-r],[side,r],[-side,r]],z-step,step<4?'#b3945e':'#73624a',.48);
+    }
+    for(let k=0;k<4;k++) {
+      for(let i=0;i<40;i++) {
+        const x=(i-19.5)*r*.042;
+        const u = x*.61 + (Math.sign(x)||1)*((i%5)*.34);
+        const knee= r*.65+(i%7)*.98;
+        const outer=r-7-(i%3)*1.08;
+        const nodes=[[u,r*.39],[u,knee-Math.abs(x-u)],[x,knee],[x,outer]];
+        const pts=nodes.map(([a,b])=>transformed(a,b,k));
+        const hot=random(i,k);
+        planeTrace(c,s,pts,z+.1,hot>.82?'#e0bc82':hot>.45?'#ac8a58':'#75664a',hot>.8?.70:.53);
+        const end=transformed(x,outer,k);
+        const pad=s.P(...end,z+.15);disc(c,pad,1.07,.65,hot>.78?'#ebce93':'#a98b59');
+        if(i%3===0){
+          const via=transformed(u,knee-Math.abs(x-u)-1.5,k); const p=s.P(...via,z+.15);
+          disc(c,p,1.03,.57,'#b29867');disc(c,p,.42,.25,'#34362c');
+        }
+      }
+      for(let j=0;j<6;j++){
+        const a=r*(.58+.059*j), b=r-3;
+        const arr=[[a,r*.52],[a,r*.78+(j*.45)],[r*.70+j*.65,b-j*1.9],[r*.60,b-j*1.9]];
+        planeTrace(c,s,arr.map(p=>transformed(...p,k)),z+.14,'rgba(182,144,87,.66)',.53);
+      }
+      // Passive components, plated lands and the two metallized end caps.
+      for(let j=0;j<8;j++){
+        const x=(j-3.5)*r*.09, y=r*.77+(j%2)*3;
+        const p=transformed(x,y,k); const ww=k%2?2.3:4.4,hh=k%2?4.4:2.3;
+        poly(c,s.rect(p[0]-ww/2-1,p[1]-hh/2-.4,ww+2,hh+.8,z+.25),'#b2986b');
+        box(c,s,p[0]-ww/2,p[1]-hh/2,ww,hh,z+1.3,.8,'#53483b','#332c29','#272725','#c5a77f');
+      }
+    }
+    for(const [x,y] of [[-1,-1],[1,-1],[-1,1],[1,1]]) {
+      const p=s.P(x*(r-5),y*(r-5),z+.2);
+      disc(c,p,2.5,1.3,'#b59860');disc(c,p,1.35,.7,'#423d30');
+    }
+  }
+  function die(c,s,x,y,w,h,z) {
+    const g=gradient(c,s.P(x,y,z),s.P(x+w,y+h,z),[[0,'#b9826b'],[.17,'#795d63'],[.43,'#a68368'],[.72,'#574c4b'],[1,'#927a64']]);
+    box(c,s,x,y,w,h,z,3.5,g,'#5c4d49','#484039','#f4cda1');
+    poly(c,s.rect(x+1.7,y+1.7,w-3.4,h-3.4,z+.10),null,'#dcc5a1',.65);
+    const margin=w*.054, gap=w*.027;
+    const bw=(w-2*margin-3*gap)/4, bh=(h-2*margin-h*.09)/2;
+    for(let row=0;row<2;row++) for(let col=0;col<4;col++) {
+      const bx=x+margin+col*(bw+gap),by=y+margin+row*(bh+h*.09);
+      const tint=random(row,col);
+      const g=gradient(c,s.P(bx,by,z),s.P(bx+bw,by+bh,z),[
+        [0,tint>.45?'#9b8f9c':'#a0968b'],[.27,'#74616a'],[.68,tint>.45?'#a17c6d':'#826f7c'],[1,'#c0a084']
+      ]);
+      poly(c,s.rect(bx,by,bw,bh,z+.2),g,'#e6cba8',.55);
+      for(let a=1;a<12;a++){
+        const yy=by+bh*a/12;
+        planeTrace(c,s,[[bx+.6,yy],[bx+bw-.6,yy]],z+.28,a%3===0?'rgba(239,212,175,.81)':'rgba(62,51,60,.74)',a%3===0?.62:.45);
+      }
+      for(let a=1;a<6;a++){
+        const xx=bx+bw*a/6;
+        planeTrace(c,s,[[xx,by+.6],[xx,by+bh-.6]],z+.29,'rgba(230,206,171,.45)',.45);
+      }
+    }
+    for(let j=0;j<27;j++){
+      const xx=x+margin+j*(w-2*margin)/27; const yy=y+h*.472;
+      poly(c,s.rect(xx,yy,w*.018,h*.05,z+.3),j%4===0?'#ead3af':'#6c5c57');
+    }
+    for(let j=0;j<20;j++){
+      const xx=x+2+j*(w-4)/20;
+      poly(c,s.rect(xx,y+.5,w*.023,.8,z+.32),'#eed0a1');
+      poly(c,s.rect(xx,y+h-1.3,w*.023,.8,z+.32),'#e2bb86');
+    }
+  }
+  function ball(c,p,r,gold=false) {
+    const g=c.createRadialGradient(p[0]-r*.32,p[1]-r*.48,.01,p[0],p[1],r);
+    g.addColorStop(0,gold?'#fff0c7':'#edd9b8');
+    g.addColorStop(.22,gold?'#e6c18b':'#b8a790');
+    g.addColorStop(.60,gold?'#ad7e47':'#7c7163');
+    g.addColorStop(1,gold?'#62432d':'#49413c');
+    disc(c,p,r,r*.86,g);
+  }
+  function registration(c,s,r,z){
+    for(const [a,b] of [[-1,-1],[-1,1],[1,-1],[1,1]]){
+      const x=a*r,y=b*r;
+      planeTrace(c,s,[[x-a*8,y],[x,y],[x,y-b*8]],z,'rgba(193,150,96,.30)',.54);
+    }
+  }
+  function hero(c,s){
+    halo(c,0,16,161,94,'rgba(238,138,62,.17)');
+    registration(c,s,111,-17);
+    for(let q=0;q<19;q++){
+      for(const [x,y] of [[-76+q*8,88],[88,-76+q*8]]) ball(c,s.P(x,y,-9),2.4);
+    }
+    substrate(c,s,99,5,11);
+    const collar=gradient(c,s.P(-58,-50,9),s.P(58,50,9),[[0,'#9d7051'],[.20,'#f6d4a2'],[.48,'#ab896a'],[.77,'#7a5d4a'],[1,'#cea575']]);
+    box(c,s,-62,-53,124,106,10,5,collar,'#816447','#574738','#f0c698');
+    box(c,s,-59,-50,118,100,12,2,'#302f2c','#564435','#524132','#ceaa7d');
+    die(c,s,-55,-46,110,92,17);
+  }
+  function wafer(c,s){
+    halo(c,2,7,151,101,'rgba(244,150,78,.14)');
+    const radius=119;
+    const slice=angle=>{ const x=Math.cos(angle)*radius, y=Math.sin(angle)*radius; return [x,y>117.3?117.3:y]; };
+    const ring=(z)=>Array.from({length:220},(_,i)=>s.P(...slice(tau*i/220),z));
+    poly(c,ring(-3),'#594238','#bc976d',.8);
+    const g=gradient(c,[-124,-62],[118,70],[[0,'#a2898b'],[.1,'#c7a88a'],[.23,'#b28671'],[.37,'#755d69'],[.51,'#9b8383'],[.66,'#bca188'],[.77,'#b58e78'],[1,'#685469']]);
+    poly(c,ring(0),g,'#efd8b0',1);
+    c.save(); poly(c,ring(0));c.clip();
+    const dx=11.8,dy=15.1;
+    const blanks=new Set(['4,1','5,1','5,2','6,2','6,3','7,3','7,4','8,4','8,5','9,5']);
+    for(let j=-9;j<=8;j++)for(let i=-11;i<=10;i++){
+      if(blanks.has(i+','+j)) {poly(c,s.rect(i*dx,j*dy,dx,dy,.1),'#262625');continue;}
+      const x=i*dx+.47, y=j*dy+.50, tint=random(i,j);
+      const tone=tint>.58?'rgba(230,206,182,.22)':tint>.30?'rgba(118,89,117,.32)':'rgba(74,62,85,.32)';
+      poly(c,s.rect(x,y,dx-.94,dy-1,.15),tone,'rgba(240,211,168,.83)',.50);
+      for(let u=1;u<7;u++) {
+        const yy=y+u*(dy-1)/7;
+        planeTrace(c,s,[[x+.6,yy],[x+dx-1.5,yy]],.21,u%2?'rgba(64,52,67,.54)':'rgba(229,201,163,.38)',.40);
+      }
+      for(let u=1;u<3;u++){
+        const xx=x+u*(dx-1)/3;
+        planeTrace(c,s,[[xx,y+.4],[xx,y+dy-1.4]],.22,'rgba(225,203,167,.66)',.42);
+      }
+    }
+    c.restore();
+    poly(c,ring(.25),null,'#e4bf96',.72);
+    // Singulated dice peel away from the wafer on increasing pitch.
+    let index=0;
+    for(const key of blanks) {
+      const [i,j]=key.split(',').map(Number), lift=1.5+index*.85;
+      const x=i*dx+2+index*1.6,y=j*dy+3+index*.4;
+      if(Math.hypot(i*dx+dx/2,j*dy+dy/2)>radius+5){index++;continue;}
+      box(c,s,x,y,dx-.9,dy-.9,lift,1.8,index%3?'#a07869':'#ab9190','#66585b','#63514c','#f6d5a5');
+      for(let z=1;z<6;z++)planeTrace(c,s,[[x+.5,y+dy*z/6],[x+dx-2,y+dy*z/6]],lift+.1,'#dfb692',.45);
+      index++;
+    }
+  }
+  function stack(c,s){
+    halo(c,0,20,148,81,'rgba(202,124,64,.14)');
+    registration(c,s,100,-43);
+    const r=83;
+    for(const [a,b] of [[-1,-1],[1,-1],[-1,1],[1,1]]){
+      c.save();c.setLineDash([1.7,3.5]);line(c,[s.P(67*a,56*b,-35),s.P(67*a,56*b,88)],'rgba(224,177,125,.36)',.60);c.restore();
+    }
+    for(let y=-7;y<=7;y++)for(let x=-7;x<=7;x++){
+      if(Math.abs(x)<4&&Math.abs(y)<4)continue;
+      ball(c,s.P(x*9.4,y*9.1,-24),2.6);
+    }
+    substrate(c,s,r,0,6);
+    const g=gradient(c,s.P(-60,-51,39),s.P(60,51,39),[[0,'#c09a77'],[.3,'#dcc6a5'],[.57,'#9c7d61'],[1,'#b4916e']]);
+    box(c,s,-63,-52,126,104,35,3.5,g,'#74573d','#745b47','#efc797');
+    for(let iy=-6;iy<=6;iy++)for(let ix=-8;ix<=8;ix++){
+      const p=s.P(ix*6.6,iy*6.7,35.4);disc(c,p,1.1,.6,(ix+iy)%4?'#776858':'#e8d2b5');
+    }
+    die(c,s,-52,-41,104,82,68);
+    const top=gradient(c,s.P(-55,-43,98),s.P(55,43,98),[[0,'#ac907c'],[.30,'#665d5d'],[.7,'#79665b'],[1,'#9d8570']]);
+    box(c,s,-58,-45,116,90,101,5.7,top,'#645951','#4c4442','#d8b397');
+    poly(c,s.rect(-53,-40,106,80,101.2),null,'rgba(227,199,168,.37)',.6);
+    const p=s.P(-48,-34,101.3);disc(c,p,2.4,1.2,'#494449');disc(c,[p[0]-.25,p[1]-.25],1.6,.76,'#887367');
+    for(let j=0;j<120;j++){
+      const x=-52+random(j,0)*104,y=-39+random(j,1)*78;
+      planeTrace(c,s,[[x,y],[x+.25+random(j,2)*1.4,y]],101.21,'rgba(236,210,182,.15)',.4);
+    }
+  }
+  function test(c,s){
+    halo(c,5,10,148,92,'rgba(217,127,52,.14)');
+    registration(c,s,99,-17);
+    substrate(c,s,88,1,9);
+    die(c,s,-53,-47,106,94,9);
+    // Probe head arranged over the rear-left edge. Each lead has an independent landing.
+    const x=-105,y=-70,z=64;
+    const plate=gradient(c,s.P(x,y,z),s.P(x+131,y+30,z),[[0,'#4d4e49'],[.40,'#8b7e69'],[.68,'#625c53'],[1,'#9a896e']]);
+    box(c,s,x,y,132,32,z,8,plate,'#49463e','#403c37','#c5ac87');
+    for(let i=0;i<23;i++) {
+      const a=x+5+i*5.45;
+      planeTrace(c,s,[[a,y+2],[a,y+14],[a+2,y+17],[a+2,y+29]],z+.1,i%4===0?'#e1c194':'#aa946f',1.05);
+      const q=s.P(a+2,y+27,z+.2);disc(c,q,1.1,.64,'#ddbf8e');
+    }
+    for(let n=0;n<23;n++){
+      const a=-99+n*5.45, b=-49+n*4.35;
+      const contact=[b,-43,10.1], elbow=[a+(b-a)*.52,-29,47];
+      const source=[a,-38,57.5];
+      const right=1.05;
+      poly(c,[s.P(...source),s.P(source[0]+2.5,source[1],source[2]),s.P(elbow[0]+right,elbow[1],elbow[2]),s.P(contact[0]+.15,contact[1],contact[2]),s.P(contact[0]-.23,contact[1],contact[2]),s.P(elbow[0]-.5,elbow[1],elbow[2])],n%3?'#c39563':'#e6bb84');
+      line(c,[s.P(...source),s.P(...elbow),s.P(...contact)],n%3?'#f2cf9f':'#ffdfae',.42);
+      const p=s.P(...contact);disc(c,p,1.05,.54,'#f2d19e');
+    }
+  }
+  function finalPlate(c,s){
+    halo(c,0,11,155,99,'rgba(230,143,70,.17)');
+    const x=-92,y=-66,w=184,h=132,z=7;
+    box(c,s,x-2,y-2,w+4,h+4,-1,7,'#4f4c47','#3e3c3a','#343332','#bcad8b');
+    const top=gradient(c,s.P(x,y,z),s.P(x+w,y+h,z),[[0,'#545044'],[.22,'#373931'],[.60,'#434237'],[.80,'#34352d'],[1,'#5d5841']]);
+    box(c,s,x,y,w,h,z,8,top,'#534a37','#352f27','#d2ba87');
+    poly(c,s.rect(x+3.2,y+3.2,w-6.4,h-6.4,z+.1),null,'#91815e',.65);
+    for(let j=-7;j<=7;j++)for(let i=-10;i<=10;i++){
+      if (Math.abs(j)<=3&&Math.abs(i)<=5) continue;
+      if ((Math.abs(j)===7&&Math.abs(i)===10)||(j===6&&i===-10)) continue;
+      const p=s.P(i*8.15,j*8.0,z+1.0);
+      disc(c,p,2.97,1.93,'#282925');
+      ball(c,[p[0],p[1]-.6],2.48,true);
+    }
+    const center=gradient(c,s.P(-42,-24,z),s.P(42,24,z),[[0,'#4e5145'],[.50,'#3e4138'],[1,'#4c5040']]);
+    poly(c,s.rect(-44,-26,88,52,z+.1),center,'rgba(221,188,122,.35)',.57);
+    for(let j=0;j<10;j++){
+      const yy=-20+j*4.3;
+      planeTrace(c,s,[[-43,yy],[-28,yy],[-22,yy+3],[17-j*.5,yy+3],[23-j*.5,yy-1],[43,yy-1]],z+.24,j%3?'rgba(154,143,95,.35)':'rgba(173,151,101,.55)',.52);
+      const p=s.P(23-j*.5,yy-1,z+.3);disc(c,p,.8,.56,'#ac9b70');
+    }
+    const a=s.P(x+4,y+4,z+.4),b=s.P(x+11,y+4,z+.4),d=s.P(x+4,y+11,z+.4);
+    poly(c,[a,b,d],'#dabf87');
+  }
+  const painters={hero,wafer,stack,test,final:finalPlate};
+  function shimmer(c,s,scene,t) {
+    if(scene==='hero'||scene==='test'){
+      const r=scene==='hero'?99:88,z=scene==='hero'?5:1;
+      for(let k=0;k<4;k++){
+        const p=(t*.15+k*.27)%1, i=8+((k*9)%28);
+        const x=(i-19.5)*r*.042, u=x*.61+(Math.sign(x)||1)*((i%5)*.34);
+        const knee=r*.65+(i%7)*.98, nodes=[[u,r*.39],[u,knee-Math.abs(x-u)],[x,knee],[x,r-7-(i%3)*1.08]];
+        const v=p*3, j=Math.min(2,Math.floor(v)), f=v-j;
+        const pos=[nodes[j][0]*(1-f)+nodes[j+1][0]*f,nodes[j][1]*(1-f)+nodes[j+1][1]*f];
+        const q=s.P(...transformed(...pos,k),z+.25);
+        const alpha=Math.sin(p*Math.PI)*.74;
+        if(alpha>.01) {halo(c,...q,3.2,2.1,'rgba(255,198,115,'+alpha+')','rgba(255,174,91,.12)');disc(c,q,.85,.5,'rgba(255,228,170,'+alpha+')');}
+      }
+    }
+    if(scene==='wafer'){
+      const q=(t*.06+.17)%1, sx=-103+206*q, y=Math.sqrt(Math.max(0,119*119-sx*sx));
+      const a=s.P(sx,-y,.48),b=s.P(sx,y,.48);
+      line(c,[a,b],gradient(c,a,b,[[0,'rgba(255,231,188,0)'],[.5,'rgba(255,224,169,.45)'],[1,'rgba(255,231,188,0)']]),.8);
+    }
+    if(scene==='final'){
+      const phase=(t*.12+.27)%1, dist=phase*155;
+      for(let j=-7;j<=7;j++) for(let i=-10;i<=10;i++){
+        if(Math.abs(j)<=3&&Math.abs(i)<=5 || Math.abs(j)===7&&Math.abs(i)===10 || j===6&&i===-10)continue;
+        const v=i*4.8+j*3.2+76;
+        if(Math.abs(v-dist)>9)continue;
+        const p=s.P(i*8.15,j*8,8);
+        disc(c,[p[0]-.75,p[1]-1.45],.78,.51,'rgba(255,240,201,'+((1-Math.abs(v-dist)/9)*.83)+')');
+      }
+    }
+    if(scene==='stack'){
+      const phase=(t*.14+.13)%1;
+      for(const [a,b] of [[-1,1],[1,-1]]){
+        const z=-27+127*phase,p=s.P(a*67,b*56,z);
+        disc(c,p,.9,.75,'rgba(245,203,145,'+(Math.sin(Math.PI*phase)*.65)+')');
+      }
+    }
+  }
+  function draw(ctx,scene,w,h,t=0,opts={}) {
+    if(!(scene in painters)||!(w>0&&h>0))return;
+    const m=ctx.getTransform(),dpr=Math.max(1,Math.min(2,Math.hypot(m.a,m.b)||1));
+    const rw=Math.max(1,Math.round(w*dpr)),rh=Math.max(1,Math.round(h*dpr));
+    const key=scene+':'+rw+':'+rh;
+    let base=cache.get(key);
+    const s=setup(scene);
+    const scale=Math.min(w*.98/s.v.width,h*.94/s.v.height);
+    const dx=w*.5,dy=h*.5+s.v.cy*scale;
+    if(!base){
+      base=document.createElement('canvas');base.width=rw;base.height=rh;
+      const c=base.getContext('2d');c.setTransform(rw/w,0,0,rh/h,0,0);
+      c.translate(dx,dy);c.scale(scale,scale);c.lineJoin='round';c.lineCap='round';
+      painters[scene](c,s);
+      cache.set(key,base);
+      if(cache.size>6)cache.delete(cache.keys().next().value);
+    }
+    const time=Number.isFinite(t)?Math.max(0,t):0;
+    const float=-Math.sin(time*.55)*Math.min(1.4,Math.max(.3,scale*.58));
+    ctx.save();ctx.translate(0,float);ctx.drawImage(base,0,0,w,h);
+    ctx.translate(dx,dy);ctx.scale(scale,scale);ctx.lineCap='round';shimmer(ctx,s,scene,time);
+    ctx.restore();
+  }
+  return {draw};
+})();
+
+</script><script>
+(() => {
+  const tau = 2 * Math.PI;
+  const layouts = new Map();
+  const brushes = new WeakMap();
+
+  function packageLayout(count) {
+    if (layouts.has(count)) return layouts.get(count);
+    const side = { 245: 17, 496: 23, 1295: 37 }[count];
+    const mid = (side - 1) / 2;
+    const pairs = [];
+    for (let row = 0; row <= mid; row++) {
+      for (let col = 0; col < side; col++) {
+        if (row === mid && col >= mid) break;
+        const x = (col - mid) / mid, y = (row - mid) / mid;
+        // Keep opposing pairs together, including the vacancies at beveled corners.
+        const edge = Math.max(Math.abs(x), Math.abs(y));
+        const corner = Math.min(Math.abs(x), Math.abs(y));
+        const score = edge + 0.28 * Math.max(0, corner - 0.38)
+          + 0.003 * Math.cos(1.7 * (row - mid) * (col - mid));
+        pairs.push({ x, y, score });
+      }
+    }
+    pairs.sort((a, b) => a.score - b.score);
+    const points = count % 2 ? [[0, 0]] : [];
+    for (const { x, y } of pairs.slice(0, Math.floor(count / 2))) {
+      points.push([x * 0.845, y * 0.845], [-x * 0.845, -y * 0.845]);
+    }
+    const result = { points, spacing: 0.845 / mid, depthKey: null, sorted: [] };
+    layouts.set(count, result);
+    return result;
+  }
+
+  function ballBrushes(ctx) {
+    if (brushes.has(ctx)) return brushes.get(ctx);
+    const sphere = new Path2D();
+    sphere.arc(0, 0, 1, 0, tau);
+    const glints = [];
+    const palettes = [
+      ['#ffffed', '#d5d8c5', '#879199', '#424d5a', '#1c2933', '#7a7d72'],
+      ['#fdffff', '#d7e6eb', '#8b9eaa', '#425365', '#202b38', '#838b8b'],
+      ['#fff8d7', '#eee3c9', '#ac9f86', '#655447', '#282a2f', '#938270']
+    ];
+    for (let kind = 0; kind < palettes.length; kind++) {
+      const g = ctx.createRadialGradient(-0.38, -0.47, 0.025, 0, 0, 1.06);
+      [0, 0.22, 0.49, 0.69, 0.84, 1].forEach((stop, i) => g.addColorStop(stop, palettes[kind][i]));
+      glints.push(g);
+    }
+    const result = { sphere, glints };
+    brushes.set(ctx, result);
+    return result;
+  }
+
+  window.drawBallPackage = function drawBallPackage(ctx, w, h, t, count, tilt) {
+    if (w <= 0 || h <= 0 || ![1295, 496, 245].includes(count)) return;
+    tilt = Math.min(1, Math.max(-1, Number(tilt) || 0));
+    const yaw = -0.41 + tilt * 0.61;
+    const cy = Math.cos(yaw), sy = Math.sin(yaw);
+    const slope = 0.64 + 0.255 * tilt;
+    const lift = Math.sqrt(1 - slope * slope);
+    const extent = Math.abs(cy) + Math.abs(sy);
+    const size = Math.min(w * 0.458 / extent, h * 0.44 / (extent * slope + 0.13));
+    const X = w / 2, Y = h * 0.487;
+    const project = (u, v, z = 0) => [
+      X + size * (u * cy - v * sy), Y + size * ((u * sy + v * cy) * slope - z * lift)
+    ];
+    const octagon = (half, notch = 0.05) => [
+      [-half + notch, -half], [half - notch, -half], [half, -half + notch],
+      [half, half - notch], [half - notch, half], [-half + notch, half],
+      [-half, half - notch], [-half, -half + notch]
+    ];
+    function line(points, stroke, width, close = false) {
+      ctx.beginPath();
+      points.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y));
+      if (close) ctx.closePath();
+      ctx.strokeStyle = stroke; ctx.lineWidth = width; ctx.stroke();
+    }
+    function polygon(points, fill) {
+      ctx.beginPath();
+      points.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y));
+      ctx.closePath(); ctx.fillStyle = fill; ctx.fill();
+    }
+    const ring = (a, z, n = 0.05) => octagon(a, n).map(([x, y]) => project(x, y, z));
+    const boardEdges = octagon(1);
+    function layer(top, bottom, half, face, seams) {
+      const a = ring(half, top), b = ring(half, bottom);
+      for (let i = 0; i < a.length; i++) {
+        const j = (i + 1) % a.length;
+        const [p, q] = [boardEdges[i], boardEdges[j]];
+        const normal = (q[1] - p[1]) * sy - (q[0] - p[0]) * cy;
+        if (normal <= 0) continue;
+        const g = ctx.createLinearGradient(a[i][0], a[i][1], b[i][0], b[i][1]);
+        face.forEach(([n, c]) => g.addColorStop(n, c));
+        polygon([a[i], a[j], b[j], b[i]], g);
+        if (seams) line([b[i], b[j]], seams, Math.max(0.65, size * 0.0026));
+      }
+    }
+
+    ctx.save();
+    ctx.lineJoin = 'round'; ctx.lineCap = 'round';
+    // Cast shadow lies under the package independently of its chamfered silhouette.
+    ctx.save();
+    ctx.translate(X, Y + size * (0.14 + 0.27 * slope));
+    ctx.scale(size, size * 0.36);
+    const shadow = ctx.createRadialGradient(0, 0, 0.12, 0, 0, 1.48);
+    shadow.addColorStop(0, 'rgba(0,0,0,.52)');
+    shadow.addColorStop(0.68, 'rgba(0,0,0,.23)');
+    shadow.addColorStop(1, 'rgba(0,0,0,0)');
+    ctx.fillStyle = shadow; ctx.fillRect(-1.48, -1.48, 2.96, 2.96); ctx.restore();
+
+    polygon(ring(0.95, -0.15), '#0c1015');
+    layer(-0.054, -0.15, 0.95, [[0, '#243848'], [.38, '#21303a'], [1, '#10171e']], '#5a5d59');
+    layer(-0.018, -0.053, 1, [[0, '#8e7760'], [.26, '#623f2e'], [.62, '#333a3a'], [1, '#88765b']], '#293b48');
+    layer(0, -0.018, 1, [[0, '#9f9e8f'], [.5, '#495963'], [1, '#283a47']]);
+
+    const gradient = ctx.createLinearGradient(X - size, Y - size * 0.48, X + size, Y + size * 0.65);
+    gradient.addColorStop(0, '#303b40');
+    gradient.addColorStop(0.23, '#1e343c');
+    gradient.addColorStop(0.53, '#152b32');
+    gradient.addColorStop(0.77, '#22363c');
+    gradient.addColorStop(1, '#101d26');
+    polygon(ring(1, 0), gradient);
+    line(ring(1, 0), '#a39779', Math.max(0.65, size * 0.003), true);
+    line(ring(0.966, 0), '#57685e', Math.max(0.6, size * 0.0025), true);
+    line(ring(0.91, 0, 0.075), '#425b5d', Math.max(0.4, size * 0.0018), true);
+
+    // Fine traces turn into the ball field. The marker occupies a vacant corner.
+    for (let edge = 0; edge < 4; edge++) {
+      const r = edge * Math.PI / 2, c = Math.cos(r), s = Math.sin(r);
+      const rot = (u, v) => project(u * c - v * s, u * s + v * c);
+      for (let k = 0; k < 23; k++) {
+        const u = -0.79 + k * 0.071;
+        const start = 0.932 - (k % 3) * 0.004;
+        const inward = 0.792 - (k % 6) * 0.021;
+        const shift = (k % 2 ? 1 : -1) * (0.018 + (k % 5) * 0.007);
+        line([rot(u, start), rot(u, 0.875), rot(u + shift, 0.875 - Math.abs(shift)), rot(u + shift, inward)], k % 6 ? '#52605a' : '#8b7659', Math.max(0.34, size * 0.00155));
+      }
+    }
+    polygon([project(-0.876, -0.876), project(-0.738, -0.876), project(-0.876, -0.738)], '#c8b17c');
+    line([project(-0.853, -0.849), project(-0.799, -0.849)], '#fff0b6', Math.max(0.8, size * 0.004));
+
+    const layout = packageLayout(count);
+    const depthKey = Math.round(yaw * 180);
+    if (depthKey !== layout.depthKey) {
+      layout.sorted = [...layout.points].sort((a, b) => (a[0] - b[0]) * sy + (a[1] - b[1]) * cy);
+      layout.depthKey = depthKey;
+    }
+    const sphereRadius = size * layout.spacing * 0.31;
+    const { sphere, glints } = ballBrushes(ctx);
+    // Parent transform includes the caller's device-pixel ratio or viewport offset.
+    const matrix = ctx.getTransform();
+    const coords = [];
+    ctx.beginPath();
+    for (const [u, v] of layout.sorted) {
+      const [x, y] = project(u, v);
+      const bx = x + sphereRadius * 0.16, by = y + sphereRadius * 0.26;
+      ctx.moveTo(bx + sphereRadius * 1.28, by);
+      ctx.ellipse(bx, by, sphereRadius * 1.28, sphereRadius * Math.max(0.40, slope * 0.82), 0, 0, tau);
+      coords.push([x, y - sphereRadius * lift * 0.7, u, v]);
+    }
+    ctx.fillStyle = 'rgba(1,8,13,.80)'; ctx.fill();
+    const reflection = Math.sin(t * 0.34) * 0.34 + tilt * 0.43;
+    for (const [x, y, u, v] of coords) {
+      const hot = Math.abs(u * 0.62 + v * 0.39 - reflection);
+      const kind = hot < 0.135 ? 2 : hot < 0.48 ? 0 : 1;
+      ctx.setTransform(matrix.a * sphereRadius, matrix.b * sphereRadius, matrix.c * sphereRadius, matrix.d * sphereRadius,
+        matrix.a * x + matrix.c * y + matrix.e, matrix.b * x + matrix.d * y + matrix.f);
+      ctx.fillStyle = glints[kind]; ctx.fill(sphere);
+    }
+    ctx.restore();
+  };
+})();
+
+
+(() => {
+  const TAU = 2 * Math.PI;
+  const groups = { grain: [], aggregate: [] };
+  let seed = 24096;
+  const random = () => ((seed = (Math.imul(1664525, seed) + 1013904223) >>> 0) / 4294967296);
+  for (let i = 0; i < 1800; i++) {
+    groups.grain.push([50 + random() * 860, 85 + random() * 224, 0.3 + random() * 0.85, random()]);
+  }
+  for (let i = 0; i < 500; i++) {
+    const x = 50 + random() * 860, y = 86 + random() * 220;
+    const r = 0.9 + Math.pow(random(), 2) * 4.2, a = random() * 6.28;
+    const sides = 4 + Math.floor(random() * 3), path = new Path2D();
+    const points = [];
+    for (let j = 0; j < sides; j++) {
+      const theta = a + TAU * j / sides;
+      const radius = r * (0.65 + 0.35 * random());
+      const u = x + Math.cos(theta) * radius * 1.25, v = y + Math.sin(theta) * radius;
+      if (j) path.lineTo(u, v); else path.moveTo(u, v);
+      points.push([u, v]);
+    }
+    path.closePath();
+    groups.aggregate.push({ path, points, tone: Math.min(4, Math.floor(5 * random())) });
+  }
+  const grains = Array.from({ length: 4 }, () => new Path2D());
+  for (const [x, y, r, g] of groups.grain) grains[Math.floor(g * 4)].rect(x, y, r * 1.4, r * 0.72);
+  const gravel = Array.from({ length: 5 }, () => new Path2D()), edges = new Path2D();
+  for (const { path, points, tone } of groups.aggregate) {
+    gravel[tone].addPath(path);
+    edges.moveTo(points[0][0], points[0][1]); edges.lineTo(points[1][0], points[1][1]);
+  }
+  const coat = new Path2D();
+  coat.moveTo(63, 299); coat.lineTo(76, 124);
+  coat.quadraticCurveTo(76.7, 113, 89, 112);
+  coat.lineTo(863, 112); coat.quadraticCurveTo(876, 112.5, 878, 126);
+  coat.lineTo(897, 299); coat.closePath();
+  const roof = new Path2D();
+  roof.moveTo(78, 118); roof.lineTo(121, 81); roof.quadraticCurveTo(126, 76, 135, 76);
+  roof.lineTo(827, 76); roof.quadraticCurveTo(836, 76, 844, 84);
+  roof.lineTo(875, 119); roof.quadraticCurveTo(872, 113, 862, 112);
+  roof.lineTo(88, 112); roof.quadraticCurveTo(80, 113, 78, 118); roof.closePath();
+
+  function line(ctx, p, color, width = 1) {
+    ctx.beginPath();
+    p.forEach(([x,y], i) => i ? ctx.lineTo(x,y) : ctx.moveTo(x,y));
+    ctx.lineWidth = width; ctx.strokeStyle = color; ctx.stroke();
+  }
+  function linear(ctx, x1, y1, x2, y2, stops) {
+    const paint = ctx.createLinearGradient(x1,y1,x2,y2);
+    stops.forEach(([n, color]) => paint.addColorStop(n, color));
+    return paint;
+  }
+  function cubic(a, b, c, d, p) {
+    const q = 1 - p;
+    return q*q*q*a + 3*q*q*p*b + 3*q*p*p*c + p*p*p*d;
+  }
+  function substrate(ctx, section) {
+    const body = linear(ctx, 0,296,0,343,[[0,'#b5a16e'],[.06,'#57757b'],[.22,'#123238'],[.5,'#273d39'],[.81,'#153039'],[1,'#78837a']]);
+    ctx.fillStyle = body; ctx.fillRect(53,297,853,45);
+    ctx.fillStyle = '#a5926e'; ctx.fillRect(54,297,852,1.6);
+    ctx.fillStyle = '#877d60'; ctx.fillRect(55,340,850,1.7);
+    if (section) {
+      for (let row=0; row<3; row++) {
+        const y=304+row*12;
+        ctx.fillStyle=row===1?'#5e6450':'#344e49'; ctx.fillRect(56,y+1,849,2.1);
+        for (let k=0; k<16; k++) {
+          const x=66+k*52+(row%2?8:0);
+          const d=(k+row)%3===0?8:-5;
+          line(ctx,[[x,y],[x+21,y],[x+26,y+d],[x+42,y+d]],'#a88354',1.55);
+        }
+      }
+      for (let k=0; k<20; k++) {
+        const x=83+k*41.2;
+        const y=300+(k%3)*6;
+        ctx.fillStyle='#c4a279';ctx.fillRect(x-1,y,2.25,338-y);
+        ctx.fillStyle='#354b48';ctx.fillRect(x+1,y,1.5,338-y);
+      }
+    }
+    for (let i=0; i<18; i++) {
+      const x=92+i*45.5;
+      ctx.fillStyle='#745e4e'; ctx.fillRect(x-9,341,18,3.3);
+      const g=ctx.createRadialGradient(x-4.5,347,1,x+0.5,349,12);
+      g.addColorStop(0,'#e8e9db');g.addColorStop(.29,'#a6b3ae');g.addColorStop(.64,'#617078');
+      g.addColorStop(.83,'#263640');g.addColorStop(1,'#131d25');
+      ctx.beginPath();ctx.ellipse(x,350.5,10.8,8.8,0,0,TAU);ctx.fillStyle=g;ctx.fill();
+    }
+  }
+  function shell(ctx) {
+    ctx.fillStyle=linear(ctx,75,110,840,306,[[0,'#515856'],[.20,'#3a4142'],[.52,'#232b31'],[.83,'#1b232a'],[1,'#333c42']]);
+    ctx.fill(coat);ctx.save();ctx.clip(coat);
+    grains.forEach((group,i)=>{ctx.fillStyle=['#495153','#58605d','#343c40','#252f35'][i];ctx.fill(group)});
+    for (let j=0;j<3;j++) {
+      ctx.save();ctx.globalAlpha=.13;
+      line(ctx,[[67,131+j*58],[897,131+j*58]],'#82908c',.65);ctx.restore();
+    }
+    ctx.restore();ctx.lineWidth=1.4;ctx.strokeStyle='#747c73';ctx.stroke(coat);
+  }
+  function cutaway(ctx, t) {
+    ctx.save(); ctx.clip(coat);
+    ctx.fillStyle=linear(ctx,0,111,0,301,[[0,'#34464b'],[.24,'#2b4247'],[.65,'#263f41'],[1,'#233335']]);
+    ctx.fill(coat);
+    // A qualitative thermal field centered at the package's representative die.
+    ctx.save();ctx.translate(480,256);ctx.scale(1,.54);
+    const heat=ctx.createRadialGradient(0,0,4,0,0,464);
+    heat.addColorStop(0,'rgba(255,158,79,.77)');heat.addColorStop(.32,'rgba(230,120,52,.59)');
+    heat.addColorStop(.60,'rgba(179,95,52,.44)');heat.addColorStop(.86,'rgba(113,99,76,.19)');heat.addColorStop(1,'rgba(77,96,96,0)');
+    ctx.fillStyle=heat;ctx.fillRect(-470,-465,940,930);ctx.restore();
+    gravel.forEach((group,i)=>{ctx.fillStyle=['rgba(186,169,123,.47)','rgba(72,105,104,.61)','rgba(200,188,151,.45)','rgba(136,143,128,.56)','rgba(204,158,98,.43)'][i];ctx.fill(group)});
+    ctx.lineWidth=.63;ctx.strokeStyle='rgba(222,202,160,.43)';ctx.stroke(edges);
+    grains.forEach((group,i)=>{ctx.fillStyle=['rgba(255,230,174,.21)','rgba(34,51,55,.58)','rgba(44,64,59,.7)','rgba(172,177,145,.39)'][i];ctx.fill(group)});
+    // Isotherms and sparse moving tracers describe direction without implying measurement.
+    for (let k=1;k<=13;k++) {
+      const rx=116+k*24, ry=9+k*13.8;
+      ctx.beginPath();
+      for(let step=0;step<=66;step++){
+        const a=Math.PI+step*Math.PI/66;
+        const x=480+Math.cos(a)*rx;
+        const y=248+Math.sin(a)*ry+2.1*Math.sin(3*a+k*.18);
+        if(step)ctx.lineTo(x,y);else ctx.moveTo(x,y);
+      }
+      ctx.strokeStyle=k<8?'rgba(255,195,104,.38)':'rgba(231,205,140,.28)';
+      ctx.lineWidth=k%3===0?1.2:.65;ctx.stroke();
+    }
+    for(let k=-6;k<=6;k++){
+      const v=k/6;
+      const x0=480+v*122,y0=244, x1=480+v*148,y1=206;
+      const x2=480+v*301,y2=166, x3=480+v*350,y3=111;
+      ctx.beginPath();ctx.moveTo(x0,y0);ctx.bezierCurveTo(x1,y1,x2,y2,x3,y3);
+      ctx.strokeStyle='rgba(255,217,152,.44)';ctx.lineWidth=k%2?1.05:1.35;ctx.stroke();
+      const p=(t*.175+(k+6)*.159)%1, q=Math.max(0,p-.078);
+      const x=cubic(x0,x1,x2,x3,p), y=cubic(y0,y1,y2,y3,p);
+      const tailX=cubic(x0,x1,x2,x3,q), tailY=cubic(y0,y1,y2,y3,q);
+      const gleam=linear(ctx,tailX,tailY,x+0.001,y,[[0,'rgba(255,188,105,0)'],[1,'rgba(255,231,169,.95)']]);
+      line(ctx,[[tailX,tailY],[x,y]],gleam,1.9);
+      ctx.fillStyle='#fff1c4';ctx.beginPath();ctx.arc(x,y,1.35,0,TAU);ctx.fill();
+    }
+
+    // A single representative silicon cross-section keeps layer count schematic.
+    ctx.fillStyle='#b17e46';ctx.fillRect(286,282,387,9.4);
+    ctx.fillStyle='#f0c47e';ctx.fillRect(284,282,391,1.8);
+    ctx.fillStyle='#5e6559';ctx.fillRect(282,291,395,6);
+    ctx.fillStyle=linear(ctx,0,245,0,282,[[0,'#83a3a4'],[.08,'#494e55'],[.18,'#2f3942'],[.75,'#192b37'],[1,'#526573']]);
+    ctx.fillRect(295,243,370,39);ctx.fillStyle='#c2b39c';ctx.fillRect(295,243,370,2);
+    for(let i=0;i<16;i++){
+      const x=301+22.7*i;
+      ctx.fillStyle=i%3===0?'#718889':'#526e73';ctx.fillRect(x,248,16,2.2);
+      ctx.strokeStyle='rgba(158,170,165,.55)';ctx.lineWidth=.7;ctx.strokeRect(x,254,15,14);
+      for(let row=0;row<4;row++) {ctx.fillStyle='#6b7b77';ctx.fillRect(x+2,257+row*2.5,10,0.6)}
+    }
+    for(let i=0;i<2;i++){
+      const left=i===0,sg=left?1:-1,x=left?295:665;
+      for(let j=0;j<4;j++){
+        const off=j*6;ctx.beginPath();ctx.moveTo(x+sg*off,245);
+        ctx.bezierCurveTo(x-sg*(25+off),223-off,x-sg*(46+off),278,x-sg*(63+off),294);
+        ctx.strokeStyle='rgba(223,183,117,.85)';ctx.lineWidth=1.3;ctx.stroke();
+        ctx.fillStyle='#d3ab6b';ctx.fillRect(x-sg*(65+off)-2,293.5,5,2.5);
+      }
+    }
+    ctx.restore();ctx.lineWidth=1.35;ctx.strokeStyle='rgba(181,181,155,.7)';ctx.stroke(coat);
+  }
+
+  window.drawThermal = function drawThermal(ctx,w,h,t,progress) {
+    if(w<=0||h<=0)return;
+    const p=Math.max(0,Math.min(1,Number(progress)||0));
+    const s=Math.min(w/940,h/365);
+    ctx.save();
+    ctx.translate(w/2,h/2);ctx.scale(s,s);ctx.translate(-480,-222);
+    ctx.lineCap='round';ctx.lineJoin='round';
+    ctx.save();ctx.translate(480,361);ctx.scale(1,.062);
+    const shadow=ctx.createRadialGradient(0,0,24,0,0,460);
+    shadow.addColorStop(0,'rgba(0,0,0,.65)');shadow.addColorStop(.7,'rgba(0,0,0,.27)');shadow.addColorStop(1,'rgba(0,0,0,0)');
+    ctx.fillStyle=shadow;ctx.fillRect(-460,-460,920,920);ctx.restore();
+
+    substrate(ctx,false);
+    ctx.fillStyle=linear(ctx,95,74,850,136,[[0,'#68716b'],[.19,'#444c4e'],[.60,'#32383c'],[.86,'#262e34'],[1,'#4f5550']]);
+    ctx.fill(roof);ctx.lineWidth=1;ctx.strokeStyle='#6f786f';ctx.stroke(roof);
+    ctx.save();ctx.clip(roof);
+    for(let j=0;j<21;j++)line(ctx,[[53,77+j*1.8],[909,77+j*1.8]],j%3===0?'rgba(224,229,208,.13)':'rgba(154,164,154,.085)',.5);
+    ctx.fillStyle='#bca87c';ctx.beginPath();ctx.ellipse(138,98,5,2.5,0,0,TAU);ctx.fill();ctx.restore();
+    shell(ctx);
+    if(p>0) {
+      const cutX=45+877*p;
+      ctx.save();ctx.beginPath();ctx.rect(43,72,cutX-43,287);ctx.clip();
+      substrate(ctx,true);cutaway(ctx,t);ctx.restore();
+      if(p<.995&&p>.006) {
+        ctx.save();ctx.beginPath();ctx.rect(52,113,855,229);ctx.clip();
+        const sweep=linear(ctx,cutX-16,0,cutX+2,0,[[0,'rgba(219,188,128,0)'],[.9,'rgba(232,200,144,.17)'],[1,'rgba(240,208,166,0)']]);
+        ctx.fillStyle=sweep;ctx.fillRect(cutX-16,113,18,229);
+        line(ctx,[[cutX,112],[cutX,341]],'rgba(238,225,187,.8)',1.35);ctx.restore();
+      }
+    }
+    ctx.restore();
+  };
+})();
+
+
+/* One isometric model, interpolated between the scale of a die and the scale of a campus. */
+window.drawFactory = (() => {
+  const mix=(a,b,t)=>a+(b-a)*t, clamp=(x)=>Math.max(0,Math.min(1,x));
+  const ease=(x)=>{const t=clamp(x);return t*t*(3-2*t);};
+  const mix3=(a,b,p)=>a.map((v,i)=>mix(v,b[i],p));
+  const color=(a,b,v)=>'rgb('+a.map((n,i)=>Math.round(mix(n,b[i],v))).join(',')+')';
+  const hash=(i,j)=>{const n=Math.sin(i*78.17+j*41.59)*9815.8;return n-Math.floor(n);};
+  const px=.823,py=.568,slope=.53;
+  const proj=(x,y,z=0)=>[x*px-y*py,(x*py+y*px)*slope-z];
+  const rect=(x,y,w,h,z)=>[proj(x,y,z),proj(x+w,y,z),proj(x+w,y+h,z),proj(x,y+h,z)];
+  const projected=ps=>ps.map(p=>proj(...p));
+  const viewCache=new Map();
+  function path(c,pts,fill,stroke,width=.5,close=true){
+    c.beginPath();c.moveTo(...pts[0]);for(let i=1;i<pts.length;i++)c.lineTo(...pts[i]);
+    if(close)c.closePath();
+    if(fill){c.fillStyle=fill;c.fill();}if(stroke){c.strokeStyle=stroke;c.lineWidth=width;c.stroke();}
+  }
+  const line=(c,pts,stroke,width=.5)=>path(c,pts,null,stroke,width,false);
+  const route=(c,pts,stroke,width=.5)=>line(c,projected(pts),stroke,width);
+  function circle(c,p,rx,ry,fill,stroke,width=.45){
+    c.beginPath();c.ellipse(p[0],p[1],rx,ry,0,0,Math.PI*2);
+    if(fill){c.fillStyle=fill;c.fill();}if(stroke){c.strokeStyle=stroke;c.lineWidth=width;c.stroke();}
+  }
+  function gradient(c,a,b,stops){
+    const g=c.createLinearGradient(...a,...b);stops.forEach(([n,col])=>g.addColorStop(n,col));return g;
+  }
+  function prism(c,x,y,w,h,z0,z1,top,front,side,edge,ew=.47){
+    const a=rect(x,y,w,h,z0),b=rect(x,y,w,h,z1);
+    path(c,[a[0],a[1],b[1],b[0]],side);
+    path(c,[a[1],a[2],b[2],b[1]],side);
+    path(c,[a[2],a[3],b[3],b[2]],front);
+    path(c,b,top,edge,ew);
+    if(edge){line(c,[a[1],a[2],a[3]],edge,ew*.55);line(c,[a[2],b[2]],edge,ew*.65);}
+  }
+  function plane(c,x,y,w,h,z,fill,stroke,width=.44){path(c,rect(x,y,w,h,z),fill,stroke,width);}
+  function fog(c,x,y,rx,ry,strength=.14){
+    c.save();c.translate(x,y);c.scale(rx,ry);const g=c.createRadialGradient(0,0,0,0,0,1);
+    g.addColorStop(0,'rgba(79,154,190,'+strength+')');g.addColorStop(.55,'rgba(61,121,151,'+strength*.48+')');g.addColorStop(1,'rgba(61,121,151,0)');
+    circle(c,[0,0],1,1,g);c.restore();
+  }
+  const blocks=[
+    // Eight memory banks become eight distinct buildings; the aisle between the banks stays open.
+    {end:[-100,-66,44,37,20],type:'plant'},
+    {end:[-47,-68,37,39,17],type:'plant'},
+    {end:[0,-66,49,38,24],type:'plant'},
+    {end:[63,-65,39,40,12],type:'shed'},
+    {end:[-98,9,36,39,13],type:'shed'},
+    {end:[-47,5,72,45,19],type:'main'},
+    {end:[40,8,31,39,13],type:'office'},
+    {end:[81,15,21,28,9],type:'utility'}
+  ];
+  function geometry(i,v){
+    const col=i%4,row=Math.floor(i/4);
+    const b=blocks[i].end;const start=[-53+col*27.1,-37+row*41.3,24.6,32.3,2.3];
+    return {dim:start.map((n,j)=>mix(n,b[j],v)),type:blocks[i].type,id:i};
+  }
+  function floor(c,p){
+    const rx=mix(93,120,p),ry=mix(70,82,p),dep=mix(7.4,2.6,p);
+    const a=proj(-rx,-ry),b=proj(rx,ry);
+    const top=gradient(c,a,b,[[0,color([53,77,89],[45,65,81],p)],[.3,color([36,58,70],[53,76,87],p)],[.76,color([36,53,64],[44,66,79],p)],[1,color([75,87,86],[73,92,102],p)]]);
+    prism(c,-rx,-ry,rx*2,ry*2,-dep,0,top,'#263a47','#344855','#8dabb7',.73);
+    const side=[proj(rx,-ry,-dep*.52),proj(rx,ry,-dep*.52),proj(-rx,ry,-dep*.52)];
+    line(c,side,'rgba(174,201,205,.70)',.50);
+    // Silk-screen / survey grid stays attached to the same ground plane.
+    for(let i=1;i<23;i++){
+      const x=-rx+i*2*rx/23;
+      route(c,[[x,-ry+1,.05],[x,ry-1,.05]],'rgba(149,187,200,.13)',.37);
+    }
+    for(let i=1;i<16;i++){
+      const y=-ry+i*2*ry/16;
+      route(c,[[-rx+1,y,.05],[rx-1,y,.05]],'rgba(149,187,200,.13)',.37);
+    }
+    // Outer contact rows widen into the parking/maintenance stripes of the two service roads.
+    for(let side=0;side<2;side++)for(let i=0;i<34;i++){
+      const x=mix(-84+i*5.1,-103+i*6.25,p);
+      const y=side?mix(63,66,p):mix(-66,-77,p);
+      plane(c,x,y,mix(1.8,.75,p),mix(3.1,4.8,p),.11,color([198,183,143],[161,182,182],p));
+    }
+    for(let side=0;side<2;side++)for(let i=0;i<18;i++){
+      const y=mix(-54+i*6.2,-63+i*7.1,p), x=side?mix(86,111,p):mix(-89,-114,p);
+      plane(c,x,y,mix(3.4,3.1,p),mix(1.6,.55,p),.12,color([194,178,138],[171,188,188],p));
+    }
+    // The die carrier sinks into the central paved yard as the campus emerges.
+    const z=mix(6.6,.25,p), ww=mix(119,207,p),hh=mix(92,131,p);
+    const carrier=gradient(c,proj(-ww/2,-hh/2,z),proj(ww/2,hh/2,z),[[0,color([186,184,164],[56,74,84],p)],[.30,color([148,154,150],[65,82,90],p)],[.72,color([101,120,125],[48,67,78],p)],[1,color([162,166,151],[68,88,96],p)]]);
+    prism(c,-ww/2,-hh/2,ww,hh,.14,z,carrier,color([100,111,112],[60,75,83],p),color([127,131,120],[60,76,86],p),color([222,219,190],[116,140,148],p),.54);
+    return {rx,ry,z};
+  }
+  function traces(c,p,f){
+    // Mirrored routed signal sets interpolate into three paved avenues and two side streets.
+    for(let k=0;k<4;k++){
+      const axis=k%2===1, dir=k<2?-1:1;
+      for(let i=0;i<20;i++){
+        const u=(i-9.5)*4.0;
+        const stage1=axis?[[dir*58,u*.87],[dir*64,u*.87],[dir*72,u],[dir*84,u]]:[[u*.8,dir*45],[u*.8,dir*48],[u,dir*56],[u,dir*64]];
+        const lane=i%4,section=Math.floor(i/4);
+        const minor=(lane-1.5)*.7;
+        let stage2;
+        if(axis){const x=dir*(107+minor);stage2=[[x,-68+section*26],[x,-64+section*26],[x,-51+section*26],[x,-43+section*26]];}
+        else{const y=dir*(dir>0?58+minor:73+minor);stage2=[[-104+section*42,y],[-98+section*42,y],[-79+section*42,y],[-65+section*42,y]];}
+        const pts=stage1.map((a,j)=>[mix(a[0],stage2[j][0],p),mix(a[1],stage2[j][1],p),.32]);
+        route(c,pts,color(i%5===0?[238,202,151]:[133,162,166],i%4===0?[146,168,174]:[78,101,113],p),mix(.68,.58,p));
+        const end=pts[3];circle(c,proj(...end),mix(1.25,.52,p),mix(.70,.29,p),color([223,188,126],[174,195,192],p));
+      }
+    }
+    // Cross-die buses separate into the central east-west road and two service spurs.
+    const rise=f.z+.18;
+    for(let n=0;n<3;n++){
+      const y=mix(-1.8+n*1.7,-17+n*4.3,p),x=mix(55,107,p);
+      route(c,[[-x,y,rise],[x,y,rise]],color([85,101,112],[29,46,60],p),mix(.82,3.6,p));
+    }
+    c.save();c.globalAlpha*=ease((p-.22)/.63);
+    for(const x of [-54,-4,56,76]){
+      route(c,[[x,-67,rise],[x,-22,rise],[x,-12,rise]],'#314b5b',3.2);
+      route(c,[[x,-66,rise],[x,-13,rise]],'rgba(187,202,201,.49)',.32);
+    }
+    c.setLineDash([2.25,2.8]);route(c,[[-106,-12.4,rise],[107,-12.4,rise]],'#b4bec0',.48);c.restore();
+  }
+  function windows(c,b,z0,z1,p){
+    const [x,y,w,h]=b.dim;
+    const op=ease((p-.12)/.76);if(op<=0)return;
+    c.save();c.globalAlpha*=op;
+    const floors=b.type==='office'?3:2;
+    for(let fl=0;fl<floors;fl++){
+      const low=z0+(fl+.47)*(z1-z0)/floors,hi=low+Math.min(2,(z1-z0)*.13);
+      const n=Math.max(3,Math.round(w/4.1));
+      // Factory glazing spans the main face; individual mullions remain visible.
+      for(let j=0;j<n;j++){
+        const x0=x+2+(w-4)*j/n, x1=x+2+(w-4)*(j+.79)/n;
+        const r=hash(j+9*b.id,fl);
+        const light=r>.66?'#f0c695':r>.37?'#b6cdd1':'#425f74';
+        path(c,projected([[x0,y+h+.04,low],[x1,y+h+.04,low],[x1,y+h+.04,hi],[x0,y+h+.04,hi]]),light);
+      }
+      const ns=Math.max(3,Math.round(h/4.2));
+      for(let j=0;j<ns;j++){
+        const y0=y+2+(h-4)*j/ns,y1=y+2+(h-4)*(j+.77)/ns;
+        path(c,projected([[x+w+.04,y0,low],[x+w+.04,y1,low],[x+w+.04,y1,hi],[x+w+.04,y0,hi]]),hash(j,b.id+fl)>.71?'#d4b995':'#648699');
+      }
+    }
+    for(let j=1;j<Math.floor(w/8);j++){
+      const a=x+w*j/Math.floor(w/8);route(c,[[a,y+h+.08,z0+.40],[a,y+h+.08,z1-.5]],'rgba(45,72,85,.46)',.45);
+    }
+    c.restore();
+  }
+  function fan(c,x,y,r,z,p,idx){
+    const h=mix(.25,1.9,p),g=proj(x,y,z+h+.1);
+    prism(c,x-r-1,y-r-1,2*r+2,2*r+2,z,z+h,'#92a8af','#627d8c','#536f81','#a6bec6',.30);
+    circle(c,g,r*.98,r*.53,'#476574','#c7d5d4',.46);
+    circle(c,g,r*.74,r*.40,'#6c8690','#91a9ae',.32);
+    for(let k=0;k<5;k++){
+      const u=k*Math.PI*2/5+idx*.32,aa=u+.5;
+      const p1=[g[0]+Math.cos(u)*r*.80,g[1]+Math.sin(u)*r*.43],p2=[g[0]+Math.cos(aa)*r*.66,g[1]+Math.sin(aa)*r*.35];
+      path(c,[g,p1,p2],'#344f61');
+    }
+    circle(c,g,.58,.37,'#cfdbd6');
+  }
+  function exhaust(c,x,y,r,z,h){
+    const a=proj(x,y,z),b=proj(x,y,z+h);
+    const g=gradient(c,[a[0]-r,a[1]],[a[0]+r,a[1]],[[0,'#536d7b'],[.27,'#dbe1dc'],[.57,'#acbec1'],[1,'#627e8d']]);
+    path(c,[[a[0]-r,a[1]],[b[0]-r,b[1]],[b[0]+r,b[1]],[a[0]+r,a[1]]],g);
+    circle(c,b,r,.46*r,'#516573','#d4e2dd',.37);
+    for(const v of [.29,.65]){
+      const q=proj(x,y,z+h*v);
+      line(c,[[q[0]-r,q[1]],[q[0],q[1]+r*.28],[q[0]+r,q[1]]],'#78919c',.49);
+    }
+    if(h>5){
+      const q=proj(x,y,z+h*.85);line(c,[[q[0]-r,q[1]],[q[0],q[1]+r*.3],[q[0]+r,q[1]]],'#d29b7c',1.03);
+    }
+  }
+  function frontRack(c,p,f){
+    const v=ease((p-.28)/.67);if(!v)return;
+    c.save();c.globalAlpha*=v;
+    const z=f.z+mix(1,9.4,v), ya=mix(22,37,p), xa=mix(-5,23,p), xb=mix(13,41,p), d=mix(1.1,3.5,p);
+    for(const x of [xa+1,(xa+xb)/2,xb-1]){
+      for(const y of [ya,ya+d])route(c,[[x,y,f.z+.18],[x,y,z]],'#a5b6b9',.65);
+      route(c,[[x,ya,z],[x,ya+d,z]],'#9bacb2',.9);
+    }
+    for(let j=0;j<3;j++){
+      const y=ya+d*j/2;route(c,[[xa,y,z+.8],[xb,y,z+.8]],j===0?'#dfa47c':j===1?'#a4b8c0':'#d1d9d4',.90);
+    }
+    for(let j=0;j<4;j++){
+      const x0=mix(xa,xb,j/4),x1=mix(xa,xb,(j+1)/4);
+      route(c,[[x0,ya+d,z-.4],[x1,ya+d,z+1.7]],'#a8b8b9',.44);
+    }
+    route(c,[[xa,ya+d,z+1.7],[xb,ya+d,z+1.7]],'#c4cfcd',.53);
+    c.restore();
+  }
+  function building(c,b,f,p){
+    const [x,y,w,h,hh]=b.dim;
+    const z0=f.z+.38,z1=z0+hh;
+    const faces={
+      front:color([75,94,106],[105,133,150],p),side:color([57,76,91],[66,94,113],p)
+    };
+    const top=gradient(c,proj(x,y,z1),proj(x+w,y+h,z1),[[0,color([186,180,165],[203,214,214],p)],[.46,color([137,143,149],[155,178,189],p)],[1,color([107,119,128],[124,151,164],p)]]);
+    prism(c,x,y,w,h,z0,z1,top,faces.front,faces.side,color([229,214,181],[209,227,228],p),.62);
+    windows(c,b,z0,z1,p);
+    // Each memory bank's metal layers become the seams of a standing-seam metal roof.
+    for(let j=1;j<12;j++){
+      const yy=y+h*j/12;
+      route(c,[[x+.8,yy,z1+.06],[x+w-.8,yy,z1+.06]],color([112,115,123],[127,153,163],p),j%3?.40:.6);
+    }
+    for(let j=1;j<6;j++){
+      const xx=x+w*j/6;
+      route(c,[[xx,y+.6,z1+.08],[xx,y+h-.6,z1+.08]],color([214,201,178],[190,207,209],p),.36);
+    }
+    plane(c,x+1.0,y+1.0,w-2,h-2,z1+.12,null,color([201,195,171],[230,232,221],p),.4);
+    const plant=ease((p-.1)/.79);
+    // Fan groups are the same array of die contacts, rising from the roof as scale changes.
+    const cols=b.type==='main'?5:b.type==='utility'||b.type==='shed'?2:3;
+    const rows=b.type==='office'?1:2;
+    let deck=z1+.20;
+    if(b.id===0||b.id===2||b.id===5){
+      const dh=mix(.08,b.id===5?2.6:3.2,plant);
+      prism(c,x+w*.10,y+h*.12,w*.80,h*.58,deck,deck+dh,'#bdcbd0','#819ba7','#648391','#d4dddb',mix(.2,.47,plant));
+      deck+=dh+.08;
+    }
+    for(let j=0;j<rows;j++)for(let i=0;i<cols;i++){
+      const ax=x+w*(.18+i*(.64/Math.max(1,cols-1))),ay=y+h*(.24+j*.37);
+      const rr=mix(.62,Math.min(w/(cols*2.8),h/(rows*3.9),b.type==='shed'?3.7:2.73),plant);
+      fan(c,ax,ay,rr,deck,plant,i+3*j);
+    }
+    if(b.id===3||b.id===7){
+      for(let j=0;j<(b.id===3?3:2);j++){
+        const ax=x+w*(.15+j*.26),ay=y+h*.80;
+        const r=mix(.55,b.id===3?1.45:1.23,plant);
+        exhaust(c,ax,ay,r,z1+.25,mix(.25,b.id===3?12+j:7.5,plant));
+      }
+    }
+    if(b.id===1&&plant>.02){
+      const yy=y+h*.80;
+      for(let i=0;i<5;i++){
+        const xx=x+w*.17+i*w*.14;
+        route(c,[[xx,yy,z1+.4],[xx,yy,z1+5*plant],[xx+1,yy,z1+5.6*plant]],'#8398a3',1.04);
+        route(c,[[xx+.22,yy,z1+2*plant],[xx+.22,yy,z1+5*plant]],'#d0dad4',.38);
+      }
+    }
+    if(b.type==='main'||b.type==='plant'){
+      const strap=mix(.42,1.1,p);
+      const yy=y+h*.80;
+      route(c,[[x+w*.12,yy,z1+.6],[x+w*.12,yy,z1+strap],[x+w*.85,yy,z1+strap],[x+w*.85,yy-2,z1+strap]],'#65818b',mix(.55,1.4,p));
+      route(c,[[x+w*.12,yy-.15,z1+strap+.29],[x+w*.85,yy-.15,z1+strap+.29]],'#dce1d5',.41);
+    }
+    if(b.type==='office'||b.type==='main'){
+      c.save();c.globalAlpha*=plant;
+      const gx=x+w*.10,gw=w*.18,gy=y+h+.08;
+      path(c,projected([[gx,gy,z0],[gx+gw,gy,z0],[gx+gw,gy,z0+3.8],[gx,gy,z0+3.8]]),'#365265','#a5b9ba',.36);
+      prism(c,gx-1,gy,gw+2,2.6,z0+3.45,z0+3.85,'#d9c0a0','#a98971','#8b7a6d','#d5c7ae',.32);
+      c.restore();
+    }
+    // The roof fascia catches the light and carries the single warm pilot stripe.
+    route(c,[[x,y+h+.05,z1-.48],[x+w,y+h+.05,z1-.48]],'#cfdbd9',.53);
+    const band=mix(.42,1.1,p);
+    if(b.id===2||b.id===5)route(c,[[x+w*.09,y+h+.06,z1-band],[x+w*.38,y+h+.06,z1-band]],'#df9566',mix(.63,1.15,p));
+  }
+  function bridges(c,p,f){
+    const v=ease((p-.16)/.78);if(!v)return;
+    c.save();c.globalAlpha*=v;
+    const x=mix(-17,-18,p), ya=mix(-3.5,-29,p), yb=mix(5,6,p);
+    const floor=f.z+mix(.7,7.2,v), width=mix(.8,4.2,v);
+    // The cross-bus becomes a covered pipe rack, complete with supports and a trussed side.
+    for(let i=0;i<4;i++){
+      const y=mix(ya,yb,i/3);
+      for(const xx of [x,x+width])route(c,[[xx,y,f.z+.2],[xx,y,floor]],'#9aafb1',.76);
+    }
+    prism(c,x,ya,width,yb-ya,floor,floor+v,'#a6b7bb','#7c969f','#587682','#b8c9c7',.36);
+    for(let i=0;i<3;i++){
+      const xx=x+width*(.14+i*.29);
+      route(c,[[xx,ya,floor+1.4*v],[xx,yb,floor+1.4*v]],i===0?'#d7a47b':'#ced8d1',.62);
+    }
+    for(let i=0;i<6;i++){
+      const y=mix(ya,yb,i/6),y1=mix(ya,yb,(i+1)/6);
+      route(c,[[x+width,y,floor],[x+width,y1,floor+1.8*v]],'#b8cacc',.44);
+    }
+    route(c,[[x+width,ya,floor+1.8*v],[x+width,yb,floor+1.8*v]],'#c2d1d0',.5);
+    c.restore();
+  }
+  function siteDetails(c,p,f){
+    const v=ease((p-.33)/.62);if(!v)return;
+    c.save();c.globalAlpha*=v;
+    const z=f.z+.20;
+    // Crosswalk, guardhouse and checkpoint canopy along the campus approach.
+    for(let j=0;j<6;j++)plane(c,27+j*1.75,51,.82,9,z,'#b0bdba');
+    prism(c,29,64,9.0,5,z,z+3.0*v,'#b9c9ca','#667e8b','#4f6a7c','#cad5d0',.45);
+    prism(c,26.5,62.8,15,7.5,z+3*v,z+3.6*v,'#cbd2cc','#899b9f','#647e8a','#c8d6d4',.4);
+    for(let i=0;i<15;i++){
+      const x=-99+i*14.2;
+      if(i===9||i===10)continue;
+      // Low light poles stay below the height of the production halls.
+      route(c,[[x,61,z],[x,61,z+3.7*v],[x+.9,61,z+4*v]],'#9caeae',.40);
+      const light=proj(x+.95,61,z+4*v);circle(c,light,.52,.38,'#f8cc92');
+    }
+    c.restore();
+  }
+  function drawGeometry(c,p){
+    fog(c,1,12,168,87,.14);
+    const f=floor(c,p);traces(c,p,f);
+    const b=blocks.map((_,i)=>geometry(i,p));
+    // Draw back row before the central rack, then the forward row.
+    const depth=b=>{const [x,y,w,h]=b.dim; return (x+w*.5)*py+(y+h*.5)*px;};
+    const back=b.slice(0,4).sort((a,b)=>depth(a)-depth(b));
+    const front=b.slice(4).sort((a,b)=>depth(a)-depth(b));
+    back.forEach(x=>building(c,x,f,p));bridges(c,p,f);front.forEach(x=>{if(x.id===6)frontRack(c,p,f);building(c,x,f,p);});
+    siteDetails(c,p,f);
+  }
+  return function drawFactory(ctx,w,h,t=0,progress=0){
+    if(!(w>0&&h>0))return;
+    const p=ease(Number.isFinite(progress)?progress:0);
+    const dpr=Math.max(1,Math.min(2,Math.hypot(ctx.getTransform().a,ctx.getTransform().b)||1));
+    const rw=Math.max(1,Math.round(w*dpr)),rh=Math.max(1,Math.round(h*dpr));
+    // Each model uses its exact view box so a phone and projector see the complete footprint.
+    const rx=mix(93,120,p),ry=mix(70,82,p),halfW=rx*px+ry*py,halfH=(rx*py+ry*px)*slope;
+    const top=halfH+mix(3,13,p),bottom=halfH+mix(8,6,p);
+    const scale=Math.min(w*.93/(halfW*2),h*.92/(top+bottom));
+    const dx=w*.5,dy=h*.5+(top-bottom)*.5*scale;
+    // Cache only the most recent positions. During playback the geometry stays static between slider events.
+    const key=rw+'x'+rh+'@'+p.toFixed(4);
+    let base=viewCache.get(key);
+    if(!base){
+      base=document.createElement('canvas');base.width=rw;base.height=rh;
+      const c=base.getContext('2d');c.setTransform(rw/w,0,0,rh/h,0,0);c.translate(dx,dy);c.scale(scale,scale);c.lineJoin='round';c.lineCap='round';
+      drawGeometry(c,p);viewCache.set(key,base);
+      if(viewCache.size>2)viewCache.delete(viewCache.keys().next().value);
+    }
+    ctx.save();ctx.drawImage(base,0,0,w,h);ctx.translate(dx,dy);ctx.scale(scale,scale);
+    // The same four carrier pulses start as electrical activity and finish as traffic on a service road.
+    const phase=Number.isFinite(t)?Math.max(0,t):0;
+    for(let i=0;i<4;i++){
+      const n=(phase*.055+i*.25)%1,sg=i%2===0?1:-1;
+      const xx=mix(-53+106*n,-101+202*n,p)*sg;
+      const yy=mix(1.6*sg,sg>0?-10:-15,p);
+      const z=mix(6.84,.75,p);
+      const q=proj(xx,yy,z);circle(ctx,q,mix(.64,.79,p),.40,i%2?'#f6ba7e':'#d6e3df');
+      if(p>.75){const tail=proj(xx-sg*1.8,yy,z);line(ctx,[tail,q],i%2?'#e3a06a':'#b0c8cf',.72);}
+    }
+    ctx.restore();
+  };
+})();
+
+
+/* Four optical transitions, drawn in stage space. No bitmaps or network resources. */
+(() => {
+  'use strict';
+  const active = new WeakMap();
+  const noop = () => {};
+  const tau = Math.PI * 2;
+  const bound = n => Math.max(0, Math.min(1, n));
+  const smooth = n => { const u = bound(n); return u * u * (3 - 2 * u); };
+
+  function stroke(c, points, color, thickness) {
+    c.beginPath();
+    c.moveTo(points[0][0], points[0][1]);
+    for (let i = 1; i < points.length; i++) c.lineTo(points[i][0], points[i][1]);
+    c.lineWidth = thickness; c.strokeStyle = color; c.stroke();
+  }
+
+  function ground(c, w, h, p, blue) {
+    const fog = c.createRadialGradient(w * .61, h * .56, 4, w * .56, h * .5, Math.hypot(w,h) * .7);
+    fog.addColorStop(0, blue ? 'rgba(6,23,34,.91)' : 'rgba(22,20,17,.92)');
+    fog.addColorStop(.64, blue ? 'rgba(5,17,28,.86)' : 'rgba(14,16,16,.85)');
+    fog.addColorStop(1, 'rgba(9,13,15,.63)');
+    c.fillStyle = fog; c.fillRect(0, 0, w, h);
+  }
+
+  // The camera skims a polished die field. Scribe lanes grow from the vanishing point.
+  function wafer(c, w, h, p) {
+    const focus = w * (.56 + .08 * p), horizon = h * (.27 - .08 * p);
+    c.translate(focus, horizon);
+    c.rotate(-.24 + p * .15);
+    const project = (x,z) => [x * 258 / z, 1490 / z];
+    const camera = p * 17;
+    const nearest = 2.3;
+    const first = Math.floor(camera + nearest);
+    for (let r = first + 51; r >= first; r--) {
+      const z = r - camera;
+      if (z < nearest) continue;
+      const end = z + .90, shade = bound(6 / z + .12);
+      const ix = Math.ceil(w * z / 450);
+      const maxColumn = Math.min(42, ix + 3);
+      const normal=new Path2D(), copper=new Path2D();
+      for (let col = -maxColumn; col <= maxColumn; col++) {
+        const x = col * 1.14 + .42;
+        const a = project(x,z), b = project(x+.99,z), d = project(x,end), e = project(x+.99,end);
+        const amber = ((Math.abs(col * 5 + r * 3) % 13) === 0);
+        const path=amber?copper:normal;
+        path.moveTo(...a); path.lineTo(...b); path.lineTo(...e); path.lineTo(...d); path.closePath();
+      }
+      c.fillStyle='rgba(142,164,151,'+(.16*shade)+')'; c.fill(normal);
+      c.fillStyle='rgba(205,126,61,'+(.24*shade)+')'; c.fill(copper);
+      if(z<24){c.strokeStyle='rgba(255,178,101,'+(.76*shade)+')';c.lineWidth=.85;c.stroke(copper);}
+    }
+    for (let col=-19; col<=19; col++) stroke(c,[project(col*1.14+.36, 67),project(col*1.14+.36,nearest)],'rgba(219,179,127,.48)',.72);
+    for (let r=first+45; r>=first; r-=2) {
+      const z=r-camera; if(z<nearest) continue;
+      stroke(c,[project(-36,z),project(36,z)],'rgba(213,183,135,'+bound(6/z+.12)+')',.64);
+    }
+  }
+
+  // A light source stays fixed on the solder as the lens passes through several rows.
+  function ballStamp() {
+    const tile = document.createElement('canvas');
+    tile.width = tile.height = 104;
+    const c = tile.getContext('2d'), m = 52, radius = 49;
+    const shine = c.createRadialGradient(37,31,1,52,55,radius);
+    shine.addColorStop(0,'#fff0c9'); shine.addColorStop(.09,'#ecd0a3');
+    shine.addColorStop(.23,'#a48f77'); shine.addColorStop(.5,'#51483c');
+    shine.addColorStop(.77,'#24282a'); shine.addColorStop(.9,'#394047'); shine.addColorStop(1,'#9d7657');
+    c.beginPath(); c.arc(m,m,radius,0,tau); c.fillStyle=shine; c.fill();
+    return tile;
+  }
+
+  function balls(c, w, h, p, tile) {
+    const centerX = w*(.54+.07*p), centerY=h*(.50-.08*p), travel=6.7*p;
+    c.translate(centerX,centerY); c.rotate(-.31+.23*p);
+    for (let row=14; row>=0; row--) {
+      const z=row*1.38+2-travel; if(z<.84) continue;
+      const depth=147/z, sweep=(1/z-.07)*291;
+      for(let col=-9;col<=9;col++){
+        const x=(col+.56)*depth*1.68, y=sweep-depth*.31;
+        const r=Math.min(146, depth*.34);
+        if(x < -w*.9-r || x>w*.9+r) continue;
+        c.globalAlpha=bound(1.42-z*.051);
+        const cx=x*.95+depth*.1, cy=y+col*1.25;
+        c.drawImage(tile,cx-r,cy-r,r*2,r*2);
+        c.drawImage(tile,cx-r,-cy-r-depth*.62,r*2,r*2);
+      }
+    }
+    c.globalAlpha=1;
+  }
+
+  // Slices of the mold compound peel apart; the thermal wave follows a moving cut plane.
+  function thermal(c, w, h, p) {
+    const xScan = -90+(w+180)*p;
+    c.lineJoin='round';
+    for(let band=-17;band<=17;band++){
+      const points=[], lit=[];
+      const origin=h*.5+band*h*.019;
+      for(let i=0;i<=100;i++){
+        const x= w*i/100, d=(x-xScan)/(w*.23+45);
+        const wave=Math.exp(-2*d*d);
+        const y=origin+(x-w*.5)*-.14 + wave*(Math.sin(band*.28+d*2.6)*h*.097-band*h*.002);
+        points.push([x,y]);
+        if(Math.abs(d)<.27) lit.push([x,y]);
+      }
+      const accent=Math.abs(band)%5===0;
+      stroke(c,points,accent?'rgba(239,165,99,.84)':'rgba(185,112,69,.47)',accent?1.55:.75);
+      if(lit.length>1) stroke(c,lit,'rgba(255,201,128,.76)',1.7);
+    }
+    const beam=c.createLinearGradient(xScan-38,0,xScan+38,0);
+    beam.addColorStop(0,'rgba(232,134,65,0)'); beam.addColorStop(.52,'rgba(239,174,112,.19)'); beam.addColorStop(1,'rgba(232,134,65,0)');
+    c.fillStyle=beam; c.fillRect(xScan-38,0,76,h);
+  }
+
+  // A survey plane pitches up while the engineered volume grows from construction lines.
+  function blueprint(c,w,h,p) {
+    const scale=Math.min(w/680,h/405)*(.77+p*.58);
+    const angle=.54-.15*p, cs=Math.cos(angle), sn=Math.sin(angle);
+    const project=(x,y,z=0)=>[w*.57+(x*cs-y*sn)*scale,h*.60+((x*sn+y*cs)*.41-z)*scale];
+    c.lineCap='round';
+    const reach=90+430*smooth(p*1.4);
+    for(let i=-8;i<=8;i++){
+      stroke(c,[project(i*39,-reach),project(i*39,reach)],'rgba(92,167,178,.31)',.8);
+      stroke(c,[project(-reach,i*39),project(reach,i*39)],'rgba(92,167,178,.31)',.8);
+    }
+    for(let r=0;r<3;r++)for(let col=0;col<4;col++){
+      const x=col*81-175,y=r*75-104,b=30+(col%3)*9;
+      const growth=smooth((p*.98+.19-r*.074-col*.044)*1.8), z=b*growth;
+      const corners=[[x,y],[x+66,y],[x+66,y+52],[x,y+52]];
+      const base=corners.map(v=>project(...v)), roof=corners.map(v=>project(...v,z));
+      stroke(c,[...base,base[0]],'rgba(116,185,190,.61)',1);
+      if(growth===0) continue;
+      c.beginPath(); c.moveTo(...roof[0]); roof.slice(1).forEach(v=>c.lineTo(...v)); c.closePath();
+      c.fillStyle='rgba(34,78,88,.68)'; c.fill();
+      stroke(c,[...roof,roof[0]],'#99d3d5',1.25);
+      for(let j=0;j<4;j++)stroke(c,[base[j],roof[j]],'rgba(141,208,211,.77)',.95);
+      for(let n=1;n<5;n++)stroke(c,[project(x+n*13,y,z),project(x+n*13,y+52,z)],'rgba(126,196,200,.47)',.56);
+    }
+    const hot=project(-210+435*p,154);
+    stroke(c,[[hot[0]-10,hot[1]],[hot[0]+10,hot[1]]],'#e5b584',1.4);
+    stroke(c,[[hot[0],hot[1]-10],[hot[0],hot[1]+10]],'#e5b584',1.4);
+  }
+
+  const scenes = new Map([[0,wafer],[2,balls],[3,thermal],[6,blueprint]]);
+  window.CXCut = (stage, from, to) => {
+    if(!stage) return noop;
+    const previous=active.get(stage); if(previous) previous();
+    const effect=scenes.get(Math.min(from,to));
+    if(!effect || Math.abs(to-from)!==1 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return noop;
+    const rect=stage.getBoundingClientRect(); if(rect.width<1||rect.height<1) return noop;
+    const canvas=document.createElement('canvas'), c=canvas.getContext('2d');
+    if(!c) return noop;
+    canvas.className='cx-optical-cut';
+    canvas.setAttribute('aria-hidden','true');
+    canvas.style.cssText='position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none;';
+    const dpr=Math.min(window.devicePixelRatio||1,1.5,1600/rect.width);
+    canvas.width=Math.max(1,Math.round(rect.width*dpr)); canvas.height=Math.max(1,Math.round(rect.height*dpr));
+    const h=500, w=h*rect.width/rect.height;
+    const tile=effect===balls?ballStamp():null;
+    const start=performance.now(),duration=effect===blueprint?940:880;
+    let frame=0,finished=false;
+    function cancel(){
+      if(finished) return;
+      finished=true; cancelAnimationFrame(frame); canvas.remove();
+      if(active.get(stage)===cancel) active.delete(stage);
+    }
+    function draw(now) {
+      if(finished) return;
+      const t=bound((now-start)/duration);
+      if(t>=1 || !canvas.isConnected){cancel();return}
+      const e=smooth(t), p=to>from?e:1-e;
+      const alpha=smooth(t/.18)*(1-smooth((t-.53)/.47));
+      canvas.style.opacity=alpha.toFixed(3);
+      c.setTransform(canvas.width/w,0,0,canvas.height/h,0,0); c.clearRect(0,0,w,h);
+      c.save(); ground(c,w,h,p,effect===blueprint); effect(c,w,h,p,tile); c.restore();
+      frame=requestAnimationFrame(draw);
+    }
+    stage.appendChild(canvas); active.set(stage,cancel); draw(start);
+    return cancel;
+  };
+})();
+
+
+(() => {
+  // Each scene uses two glass partials and a short, filtered mechanical transient.
+  const timbres = [
+    [349.23, 2.56, .31, 1550], [392.00, 2.13, .22, 1850], [329.63, 2.52, .24, 1350],
+    [523.25, 2.69, .35, 2160], [293.66, 2.06, .36, 1140], [440.00, 2.49, .28, 1640],
+    [369.99, 2.28, .22, 1580], [261.63, 2.54, .30, 1240], [523.25, 2.01, .45, 1480]
+  ];
+  let engine = null;
+
+  function stop() {
+    const old = engine;
+    engine = null;
+    if (!old) return;
+    old.master.gain.cancelScheduledValues(old.ctx.currentTime);
+    old.master.gain.value = 0;
+    old.master.disconnect();
+    if (old.ctx.state !== 'closed') old.ctx.close().catch(() => {});
+  }
+
+  function create() {
+    const Audio = window.AudioContext || window.webkitAudioContext;
+    if (!Audio) return null;
+    const ctx = new Audio();
+    const master = ctx.createGain();
+    master.gain.value = .48;
+    master.connect(ctx.destination);
+    const n = Math.ceil(ctx.sampleRate * .029), grain = ctx.createBuffer(1, n, ctx.sampleRate);
+    const data = grain.getChannelData(0);
+    let bits = 16713, last = 0;
+    for (let i = 0; i < n; i++) {
+      bits = (Math.imul(bits, 1664525) + 1013904223) >>> 0;
+      const sample = bits / 2147483648 - 1;
+      data[i] = (sample - last * .45) * Math.exp(-6.2 * i / n);
+      last = sample;
+    }
+    return { ctx, master, grain, current: null, ready: false };
+  }
+
+  async function enable() {
+    let local;
+    try {
+      local = engine || (engine = create());
+      if (!local) return false;
+      if (local.ctx.state !== 'running') await local.ctx.resume();
+      if (local !== engine) return false;
+      local.ready = local.ctx.state === 'running';
+      if (!local.ready) stop();
+      return local.ready;
+    } catch {
+      if (local === engine) stop();
+      return false;
+    }
+  }
+
+  function cue(index) {
+    const e = engine;
+    if (!e?.ready || e.ctx.state !== 'running') return;
+    const [hz, ratio, tail, clickHz] = timbres[Math.max(0, Math.min(8, Math.trunc(index) || 0))];
+    const ctx = e.ctx, at = ctx.currentTime + .002;
+    // Fast navigation fades the previous note before the new note opens.
+    if (e.current) e.current.gain.setTargetAtTime(0, at, .006);
+    const voice = ctx.createGain();
+    e.current = voice;
+    voice.connect(e.master);
+    const noise = ctx.createBufferSource(), filter = ctx.createBiquadFilter(), impulse = ctx.createGain();
+    noise.buffer = e.grain;
+    filter.type = 'bandpass'; filter.frequency.value = clickHz; filter.Q.value = .9;
+    impulse.gain.value = .145;
+    noise.connect(filter); filter.connect(impulse); impulse.connect(voice);
+    noise.onended = () => { noise.disconnect(); filter.disconnect(); impulse.disconnect(); };
+    noise.start(at);
+    function partial(freq, length, level, delay, final) {
+      const src = ctx.createOscillator(), env = ctx.createGain();
+      const t = at + delay;
+      src.type = 'sine';
+      src.frequency.setValueAtTime(freq * 1.0025, t);
+      src.frequency.exponentialRampToValueAtTime(freq, t + length * .55);
+      env.gain.setValueAtTime(.0001, t);
+      env.gain.exponentialRampToValueAtTime(level, t + .008);
+      env.gain.exponentialRampToValueAtTime(.00012, t + length);
+      src.connect(env); env.connect(voice);
+      src.onended = () => {
+        src.disconnect(); env.disconnect();
+        if (final) { voice.disconnect(); if (e.current === voice) e.current = null; }
+      };
+      src.start(t); src.stop(t + length + .009);
+    }
+    partial(hz, tail, .092, .011, true);
+    partial(hz * ratio, tail * .51, .035, .004, false);
+  }
+
+  window.CXSound = { enable, disable: stop, cue };
+})();
+
+</script><script>
+const primary = {
+  filing:['2025.12.30　首次公开发行申报稿，生产模式，第 119 页','https://static.sse.com.cn/stock/disclosure/announcement/c/202512/002170_20251230_B8QS.pdf#page=119'],
+  process:['2026.07.22　招股说明书，工艺流程图，第 162 页','https://static.cninfo.com.cn/finalpage/2026-07-22/1225435990.PDF#page=162'],
+  operating:['2026.08.29　长鑫科技半年报，生产模式，第 16 页','https://static.cninfo.com.cn/finalpage/2026-08-29/1225529543.PDF#page=16'],
+  sample:['2026.08.29　长鑫科技半年报，产品布局，第 18 页','https://static.cninfo.com.cn/finalpage/2026-08-29/1225529543.PDF#page=18'],
+  lp6:['2026.09.07　长鑫存储，LPDDR6 旗舰手机首发量产','https://www.cxmt.com/news/info_96.html'],
+  lp5:['2026.09.20　长鑫存储，G5 平台与两款 LPDDR5X 量产产品','https://www.cxmt.com/news/info_97.html'],
+  ramp:['2026.10.30　长鑫科技投资者关系活动记录，第 8 页','https://dataclouds.cninfo.com.cn/shgonggao/investor/2026/20261031/28d024d8253df5d5c750e701ae616b97.pdf#page=8'],
+  plan:['2026.09.29　长鑫科技公告 2026-006，二期概算，第 5 页','https://static.cninfo.com.cn/finalpage/2026-09-29/1225586345.PDF#page=5'],
+  case:['2026.09.29　长鑫科技公告 2026-006，项目范围与投资理由，第 2–3 页','https://static.cninfo.com.cn/finalpage/2026-09-29/1225586345.PDF#page=2'],
+  env:['2026.05.27　补充法律意见书，二期环评审批记录，第 71 页','https://static.sse.com.cn/stock/disclosure/announcement/c/202605/002170_20260527_0LW5.pdf#page=71'],
+  ffu:['2026.08.05　中电二公司，二期洁净室风机过滤单元采购公告','https://www.cec-ec.com.cn/cms/channel/2xmgg1/68102.htm'],
+  approved:['2026.10.31　长鑫科技公告 2026-019，股东会与募集资金监管，第 2 页','https://static.cninfo.com.cn/finalpage/2026-10-31/1225649688.PDF#page=2'],
+  clean:['2026.11.30　中国电子智慧 E 采，二期 F01 无尘室系统包成交公告','https://www.ec-cec.com/cms/default/webfile/cjjggg/20261130/1312110774088368128.html'],
+  power:['2026.12.03　中国电子智慧 E 采，合肥 T2 洁净包临电工程成交公告','https://www.ec-cec.com/cms/default/webfile/cjjggg/20261203/1313201981514317824.html']
+};
+const scenes = [
+  {id:'cover',label:'序幕',title:'交付之前',theme:'carbon',notes:'这场回顾从两个尺度看长鑫的后道。一边是小到能放进手机的封装，一边是合肥正在推进的测试基地。观察窗口取 2025 年 12 月 4 日至 2026 年 12 月 4 日。本文根据集团、产品与工程方的公开披露整理。',sources:['lp6','plan','power']},
+  {id:'process',label:'工序',title:'一片晶圆的后道旅程',theme:'paper',notes:'先看测试发生的位置。晶圆上的裸片要先做电性筛选，封装后还要重新测试功能和速度。以模组出货时，合格颗粒会再上板，整条模组还有装联和测试。手机内存可以以封装颗粒形式交付。点击工序，可以逐项讲解。',sources:['process','operating']},
+  {id:'owners',label:'协作',title:'一批订单，谁来接？',theme:'blue',notes:'2025 年 12 月的申报稿已披露封装研发与生产的分工。半年报进一步说明排产与供应商管理。成品测试由长鑫产品合肥和外部封测厂共同承担，以自测为主。图中两条路径表示有两种执行主体，线宽没有数量含义。',sources:['filing','operating']},
+  {id:'balls',label:'封装',title:'把芯片翻过来',theme:'carbon',notes:'切换三种封装，让观众看背面的焊球数。每个点代表一颗焊球，位置按几何阵列示意，不能用作引脚定义。LPDDR6 中 16 Gb 是单颗粒容量，16 GB 是封装容量。245 球和 496 球属于同次发布的两款 G5 LPDDR5X。',sources:['lp6','lp5']},
+  {id:'thermal',label:'材料',title:'封装如何散热？',theme:'carbon',notes:'拖动剖视滑杆，先看包覆芯片的塑封料，再看热量经材料向外扩散的路径。在相同耗散功率等条件下，热阻越小，热源与参考点间的温差越小。约 40% 是公司对该产品颗粒热阻的描述。示意线只说明热的传递方向。',sources:['lp6']},
+  {id:'journey',label:'交付',title:'从送样到装进手机',theme:'paper',notes:'这里追踪的是长鑫 LPDDR6 产品线的三次披露。半年报记载客户送样验证，9 月发布公告明确了首发机型。10 月底，公司在交流中说明出货规模仍在爬升，未披露逐月数量。三个图形分别表示交付状态。',sources:['sample','lp6','ramp']},
+  {id:'capital',label:'投资',title:'测试厂的钱花在哪里？',theme:'paper',notes:'合肥二期要为 DRAM 提供测试和模组组装。公司指出，DRAM 测试设备专用，外协伙伴的新增设备有可能跟不上产品和产能扩张。计划总投资为 108 亿元，其中设备购置及安装 81.80 亿元。50 亿元超募资金包含在设备预算内。图中“其余”合计 2.80 亿元。',sources:['case','plan','approved']},
+  {id:'build',label:'工程',title:'合肥二期走到哪一步？',theme:'blue',notes:'环评批复、洁净室采购、投资议案通过分别对应不同的工程和治理节点。11 月 30 日公告将 F01 无尘室系统包与合肥 T2 洁净包对应起来，12 月 3 日的同名工程包出现施工临电采购成交。此处记录的是采购进度。厂区模型只帮助理解工程规模，布局为概念示意。',sources:['env','ffu','plan','approved','clean','power']},
+  {id:'ending',label:'尾声',title:'从一颗芯片，到一座厂',theme:'blue',notes:'请观众拉动滑杆，从芯片走线拉远至测试厂区。产品线上，长鑫已确认 LPDDR6 量产商用。工程线上，本次追踪到的 12 月 3 日记录，是洁净室施工配套采购。展望后续，能证明新增测试能力的下一组证据将是设备进场、产线验证及投产披露。',sources:['lp6','ramp','plan','clean','power']}
+];
+const stations=[
+  ['CP','晶圆测试','wafer','探针接触晶圆上的裸片，检查直流参数、存储功能及工作裕度，并进行修复和晶圆级老化。','晶圆与切割道'],
+  ['PKG','芯片封装','stack','晶圆减薄、切割后，把裸片贴到基板上，完成打线、塑封和植球，让芯片拥有可连接的外部接口。','封装结构分层'],
+  ['FT','成品测试','test','芯片封装完还要再测。经过老化和存储核心测试，再按成品性能进行筛选和分档。','成品测试接触示意'],
+  ['DIMM','模组加工','module','以模组交付的产品还要把合格颗粒装到电路板上，再测试整条模组能否一起工作。','内存模组装联示意']
+];
+const routes=[
+  ['芯片封装','技术由长鑫研发，封装生产委托外部厂商。','外包管理部评估新厂商和新项目，跟进日常质量与交付。后道采购部负责谈判、签约和账单核对。'],
+  ['成品测试','自测为主，外协为辅。合肥子公司承担部分成品测试。','计划部门把任务分到自有和委外测试厂，生产部门落实排产。外包管理商务部跟进质量与交付，后道采购部跟踪订单。'],
+  ['模组加工','合肥子公司与外协厂商共同承担模组的加工和测试。','生产部门按计划安排两类工厂的任务，外包管理商务部负责外协项目导入和交付，后道采购部跟进合同和订单。']
+];
+const packages=[
+  [1295,'LPDDR6','9 月 7 日，长鑫宣布 LPDDR6 在旗舰手机量产商用。16 Gb 单颗粒组成 16 GB 封装，底部采用 1,295 球 FBGA。'],
+  [496,'LPDDR5X','9 月 20 日，长鑫披露一款 496 球 G5 LPDDR5X 已进入规模量产，单颗容量为 24 Gb。'],
+  [245,'LPDDR5X','同期量产的另一款 G5 LPDDR5X 采用 245 球封装，单颗容量同为 24 Gb。两款产品适配不同终端需求。']
+];
+const budget=[
+  ['设备购置及安装',81.8,'#a85c31','占总投资 75.74%。拟投入的 50 亿元超募资金全部用于这一项。'],
+  ['建筑工程',16.9,'#698579','占总投资 15.65%，为厂房等建筑工程的计划费用。'],
+  ['建设期利息',6.5,'#a39674','占总投资 6.02%，对应项目建设期间的利息。'],
+  ['其余费用',2.8,'#56656e','包括铺底流动资金 1.50 亿元、无形资产 0.65 亿元、预备费 0.45 亿元和工程建设其他费用 0.20 亿元。']
+];
+const milestones=[
+  ['02.11','二期环评获批','二期项目取得环境影响报告表审批意见，文号为环建审〔2026〕2011 号。'],
+  ['08.05','洁净室设备启动采购','中电二公司为合肥二期发布风机过滤单元（FFU）采购公告。这是洁净室空气处理设备。'],
+  ['09.28','投资方案经董事会审议','董事会通过使用部分超募资金投资新项目的议案。二期项目计划建设期为 37 个月。'],
+  ['10.19','股东会通过资金方案','股东会审议通过。10 月 31 日，公司进一步披露募集资金专户及三方监管协议。'],
+  ['11.30','无尘室配套采购成交','F01 无尘室系统包公示挡烟垂壁采购结果，公告正文将该项目称为“合肥 T2 洁净包”。'],
+  ['12.03','施工临电采购成交','同一洁净工程包公示临时用电工程采购结果。二期的下一步仍要看测试设备导入与产线验证。']
+];
+
+
+const $ = (s,scope=document) => scope.querySelector(s);
+const icons={
+  mute:'<path d="M3 9h4l5-4v14l-5-4H3zM16 9l5 6m0-6-5 6"/>', sound:'<path d="M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/>',
+  grid:'<rect x="3.5" y="3.5" width="6" height="6"/><rect x="14.5" y="3.5" width="6" height="6"/><rect x="3.5" y="14.5" width="6" height="6"/><rect x="14.5" y="14.5" width="6" height="6"/>',
+  book:'<path d="M3 5.5c3.5-1 6-.6 9 1.3 3-1.9 5.5-2.3 9-1.3v13.1c-3.5-1-6-.6-9 1.3-3-1.9-5.5-2.3-9-1.3zM12 7v13"/>',
+  full:'<path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/>',small:'<path d="M9 4v5H4m11-5v5h5m0 6h-5v5M4 15h5v5"/>',
+  left:'<path d="m10 5-7 7 7 7M3 12h17"/>',right:'<path d="m14 5 7 7-7 7M21 12H4"/>',
+  play:'<path d="m7 4 12 8-12 8z"/>', pause:'<path d="M8 5v14m8-14v14" stroke-width="3"/>',
+  close:'<path d="m6 6 12 12M18 6 6 18"/>',replay:'<path d="M4 11a8 8 0 1 1 2 7M4 5v6h6"/>'
+};
+function icon(name){return '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">'+icons[name]+'</svg>'}
+function iconize(scope=document){scope.querySelectorAll('i[data-i]').forEach(el=>el.innerHTML=icon(el.dataset.i))}
+const pads=n=>String(n).padStart(2,'0');
+const cross='<span class="target t1"></span><span class="target t2"></span><span class="target t3"></span><span class="target t4"></span>';
+const meta=t=>'<div class="meta">'+t+'</div>';
+const figcap=(a,b)=>'<figcaption class="figcap"><span>'+a+'</span><span>'+b+'</span></figcaption>';
+const art=(a,b,cls='',extra='',ctrl='')=>'<figure class="figure '+cls+'"><div class="artbox">'+cross+'<canvas role="img" aria-label="'+a+'"></canvas>'+extra+'</div>'+figcap(a,b)+ctrl+'</figure>';
+const range=(name,min,max,value,step,left,right)=>'<label class="ballrange"><span>'+name+'</span><input data-range type="range" min="'+min+'" max="'+max+'" value="'+value+'" step="'+step+'" aria-label="'+name+'"><span class="rangeValue">'+right+'</span></label>';
+const tabs=(items,active,name)=>'<div class="tabs" role="group" aria-label="'+name+'">'+items.map((v,i)=>'<button data-tab="'+i+'" aria-pressed="'+(i===active)+'">'+v+'</button>').join('')+'</div>';
+const split=(copy,figure)=>'<div class="split"><div class="copy">'+copy+'</div>'+figure+'</div>';
+const state={station:0,route:1,pkg:0,tilt:.24,heat:.78,budget:0,mile:5,zoom:0};
+function stationList(){
+  return '<div class="stations" role="group" aria-label="选择工序">'+stations.map(([code,title],i)=>'<button data-tab="'+i+'" aria-pressed="'+(i===state.station)+'"><span class="knum">'+code+'</span>'+title+'<b>'+(i===state.station?'↗':'·')+'</b></button>').join('')+'</div>';
+}
+function routeSVG(i){
+  const both=i!==0, labels=i===0?['长鑫研发','委托生产','外协封装厂']:i===1?['综合计划','自主测试厂','委外测试厂']:['生产计划','合肥子公司','外协厂商'];
+  const left='M84 128 H166 Q183 128 200 128 H253', high='M253 128 H279 Q299 128 299 106 V85 Q299 66 318 66 H393',low='M253 128 H279 Q299 128 299 149 V172 Q299 191 318 191 H393',straight='M253 128 H393';
+  const signal=(path,col)=>'<path d="'+path+'" stroke="'+col+'" stroke-width="2.2" fill="none"/><path class="phasegraph" d="'+path+'" stroke="'+col+'" stroke-width="5" opacity=".48" fill="none"/>';
+  const node=(x,y,sub,label,shape)=>'<g transform="translate('+x+' '+y+')"><rect x="-62" y="-32" width="124" height="64" rx="3" fill="#152b34" stroke="'+(shape?'#dda97d':'#85becb')+'"/><text text-anchor="middle" y="-5" font-size="10" letter-spacing="2.1" fill="#bdd3dc">'+sub+'</text><text text-anchor="middle" y="17" font-size="17" font-weight="600" fill="#f3eee2">'+label+'</text></g>';
+  return '<svg class="rSVG" viewBox="0 0 520 267" role="img" aria-label="'+(both?labels[0]+'分配至'+labels[1]+'和'+labels[2]:'长鑫研发技术，委托外协封装厂生产')+'">'+
+    '<g fill="none" stroke="#547b84" stroke-width="1" opacity=".24"><path d="M18 47h122l34 34h45m-80 126h64l41-40h35M305 24h153m-89 209h125"/><circle cx="253" cy="128" r="31"/><circle cx="253" cy="128" r="39"/></g>'+
+    signal(left,'#92c8ce')+(both?signal(high,'#8dd9df')+signal(low,'#d8a87d'):signal(straight,'#d8a87d'))+
+    '<path d="m253 115 13 13-13 13-13-13z" fill="#dab389" stroke="#fff2d8"/>'+
+    node(82,128,i===0?'DESIGN':'PLAN',labels[0],false)+(both?node(432,66,'IN-HOUSE',labels[1],false)+node(432,191,'PARTNER',labels[2],true):node(432,128,'PARTNER',labels[2],true))+'</svg>';
+}
+function phaseGraphic(i){
+  let paths='';
+  const wire=(d,c='#74877b',w=1,extra='')=>'<path d="'+d+'" fill="none" stroke="'+c+'" stroke-width="'+w+'" '+extra+'/>';
+  if(i===0){
+    for(let j=0;j<8;j++){paths+=wire('M10 '+(20+j*10)+'h37l22 '+(28-j*8)+'h20');paths+=wire('M137 '+(33+j*6)+'h17l24 '+(j*6-21)+'h45','#ab774b');}
+    paths+='<rect x="85" y="33" width="52" height="51" rx="3" fill="#35443d" stroke="#a98968"/><rect x="97" y="45" width="28" height="27" fill="#c29b6d"/>';
+    for(let j=0;j<5;j++)paths+=wire('M99 '+(48+j*4)+'h23','#685944',1);
+  }else if(i===1){
+    paths+='<g transform="translate(78 6) rotate(-9 34 47)"><rect width="63" height="100" rx="10" fill="#34473f" stroke="#a9774b" stroke-width="2"/><rect x="5" y="6" width="53" height="89" rx="7" fill="#d1d1be"/><rect x="13" y="37" width="36" height="28" fill="#575f50"/><rect x="19" y="42" width="24" height="18" fill="#b57a4c"/><circle cx="32" cy="11" r="2" fill="#56645c"/></g>';
+    for(let j=0;j<5;j++)paths+=wire('M19 '+(33+j*12)+'h35l10 -8h13','#879585')+wire('M146 '+(24+j*12)+'h15l13 7h31','#9e825f');
+  }else{
+    for(let j=0;j<3;j++){for(let k=0;k<5;k++){let x=35+k*34,y=21+j*26;paths+='<g transform="translate('+x+' '+y+')"><path d="m0 5 9-5 12 5-9 5z" fill="#d2a774" stroke="#98734d"/><path d="m0 5 12 5 9-5v3l-9 6L0 8z" fill="#596b5b"/></g>'}}
+    paths+=wire('M20 102h175l18-11','#7c8a78',1.3,'class="phasegraph"');
+  }
+  return '<svg aria-hidden="true" viewBox="0 0 230 114">'+paths+'</svg>';
+}
+function moduleSVG(){
+  let s='<svg class="dimm" viewBox="0 0 540 310" aria-hidden="true"><g transform="translate(42 87) skewY(-8)"><path d="M0 20H453V148H252l-8-10-8 10H0Z" fill="#37423a" stroke="#e1ba83" stroke-width="2"/>';
+  for(let i=0;i<81;i++){if(i>41&&i<46)continue;s+='<rect x="'+(6+i*5.4)+'" y="131" width="2.8" height="16" fill="#cca770"/>'}
+  for(let i=0;i<8;i++){let x=13+i*54;s+='<g transform="translate('+x+' 57)"><rect width="40" height="47" rx="2" fill="#101913" stroke="#cb9c6c"/><path d="M4 4h31m-31 4h22m-15 16h16" stroke="#767e67"/><path d="M5 48v16l12 11h9m6-27v14l9 8" fill="none" stroke="#949475"/></g>'}
+  return s+'</g></svg>';
+}
+const phaseData=[
+ ['2026.08.29','送样验证','半年报披露，LPDDR6 已向客户送样，进入验证阶段。'],
+ ['2026.09.07','量产商用','小米 18 Fold 成为首发机型。LPDDR6 走进实际销售的旗舰手机。'],
+ ['2026.10.30','出货爬坡','在投资者交流会上，长鑫表示 LPDDR6 的出货规模仍在爬升。']
+];
+function sceneHTML(i){
+  if(i===0)return split(meta('2025.12.04 — 2026.12.04')+'<h1>交付之前</h1><p class="heroline">长鑫存储后道的一年</p><p class="lede">翻过一颗手机内存，背面有 1,295 个焊球。把镜头拉远，合肥正在为下一批芯片建测试厂。</p><button class="cta" data-action="next">开始放映 <i data-i="right"></i></button>',
+    art('封装芯片与互连基板 · 结构示意','FIG. 01 / PACKAGE','','<span class="arttop">DRAM PACKAGE<br>ISOMETRIC VIEW</span>'));
+  if(i===1){
+    let k=stations[state.station];
+    return split(meta('2026.07　招股说明书')+'<h2>一片晶圆的<span class="line">后道旅程</span></h2>'+stationList()+'<p class="station-info" aria-live="polite">'+k[3]+'</p>',
+      art(k[4],'FIG. 02 / '+k[0],'graphicdark',k[2]==='module'?moduleSVG():''));
+  }
+  if(i===2){
+    let v=routes[state.route];
+    return split(meta('2025.12 / 2026.08　生产模式')+'<h2>一批订单，<span class="line">谁来接？</span></h2><p class="lede" aria-live="polite">'+v[1]+'</p>'+tabs(routes.map(r=>r[0]),state.route,'选择业务')+'<p class="route-note">'+v[2]+'</p>',
+       '<figure class="figure routeblock blueprint"><div class="micro">生产任务分配</div>'+routeSVG(state.route)+figcap('执行路径示意','FIG. 03 / ROUTING')+'</figure>');
+  }
+  if(i===3){
+    let p=packages[state.pkg];
+    return split(meta('2026.09　移动内存')+'<div class="ballcopy"><h2>把芯片翻过来</h2><div class="bignum number" aria-live="polite">'+p[0].toLocaleString('en-US')+'<em>个焊球</em></div><p class="lede">'+p[2]+'</p></div>'+tabs(packages.map(q=>q[0].toLocaleString('en-US')+' 球'),state.pkg,'选择封装规格'),
+      art('FBGA 背面 · 球数按规格，位置示意','FIG. 04 / '+p[1],'ballfig','',''+range('旋转封装',-1,1,state.tilt,.01,'','视角')));
+  }
+  if(i===4){
+    return split(meta('2026.09.07　封装材料')+'<div class="heatcopy"><h2>封装如何散热？</h2><div class="bignum number"><small>约</small>40<em>%</em></div><p class="metriclabel">颗粒热阻降幅</p><p class="lede">长鑫用高导热环氧塑封料包覆 LPDDR6 芯片。它保护裸片，也让工作中产生的热更容易传到封装表面。</p></div>',
+    art('热量经塑封料向外传递 · 原理示意','FIG. 05 / THERMAL','','',range('剖开封装',0,1,state.heat,.01,'','截面')));
+  }
+  if(i===5)return '<div class="fullwrap">'+meta('2026.08 — 2026.10　LPDDR6 交付记录')+'<div class="topline"><h2>从送样到装进手机</h2><p class="lede">从半年报到业绩交流会，三次披露记录了长鑫 LPDDR6 的交付进度。</p></div><div class="phasegrid">'+phaseData.map((p,k)=>'<article class="phase"><time>'+p[0]+'</time>'+phaseGraphic(k)+'<h3>'+p[1]+'</h3><p>'+p[2]+'</p></article>').join('')+'</div></div>';
+  if(i===6){
+    return '<div class="fullwrap">'+meta('2026.09.29　合肥后道测试基地二期')+'<div class="topline"><h2>测试厂的钱花在哪里？</h2></div><div class="capgrid"><div class="capstat"><span class="number">108</span><b>亿元</b><small>合肥二期计划总投资</small><p>新厂规划用于 DRAM 测试和模组组装，建设期 37 个月。公司希望自有测试能力能跟上产品种类和产量的增长。</p></div><figure><div class="bars" role="img" aria-label="计划投资用途按金额占比分段">'+budget.map((a,k)=>'<span style="flex:'+a[1]+';background:'+a[2]+';opacity:'+(state.budget===k?1:.70)+'"></span>').join('')+'</div><div class="budgetrows" role="group" aria-label="查看预算用途">'+budget.map((a,k)=>'<button data-tab="'+k+'" aria-pressed="'+(k===state.budget)+'"><i style="background:'+a[2]+'"></i>'+a[0]+'<strong>'+a[1].toFixed(2)+' 亿元</strong></button>').join('')+'</div><p class="budgetdetail" aria-live="polite">'+budget[state.budget][3]+'</p></figure></div></div>';
+  }
+  if(i===7){
+    return split(meta('2026.02 — 2026.12　合肥 · 肥西')+'<h2>合肥二期<span class="line">走到哪一步？</span></h2><div class="ledger" role="group" aria-label="选择工程节点">'+milestones.map((r,k)=>'<button data-tab="'+k+'" aria-pressed="'+(k===state.mile)+'"><time>'+r[0]+'</time><span>'+r[1]+'</span><b>'+(k===state.mile?'↗':'·')+'</b></button>').join('')+'</div><p class="event-card" aria-live="polite">'+milestones[state.mile][2]+'</p>',
+     art('后道测试厂区 · 概念示意','FIG. 08 / TEST FACILITY','blueprint'));
+  }
+  return split(meta('2026.12.04　回看这一年')+'<h2>从一颗芯片，<span class="line">到一座厂</span></h2><p class="lede">在手机里，长鑫的 LPDDR6 已经出货。回到合肥，二期洁净室的施工配套已有采购结果。下一步，要看专用测试设备何时进场、产线何时验证投产。</p><div class="endActions"><button class="cta" data-action="scale">拉远镜头 <i data-i="right"></i></button><button class="replay" data-action="restart"><i data-i="replay"></i>从头播放</button></div>',
+    art('芯片与测试厂 · 连续变形示意','FIG. 09 / SCALE','','',range('观察尺度',0,1,state.zoom,.01,'','厂区')));
+}
+
+
+const show=$('#show'),stage=$('#stage'),panel=$('#panel');
+const reduced=matchMedia('(prefers-reduced-motion:reduce)');
+const sceneClasses=['hero','process','owners','balls','thermal','journey','capital','history','ending'];
+let index=-1, currentScene=null, timer=0, auto=false, focusBack=null;
+let canvas=null,ctx=null,raf=0,lastFrame=0,origin=performance.now(),morph=null;
+const scrub=$('#scrub'), arrows={prev:$('#prev'),next:$('#next')};
+scrub.innerHTML=scenes.map((x,n)=>'<button title="'+pads(n+1)+'　'+x.title+'" aria-label="第 '+(n+1)+' 幕 '+x.title+'" data-jump="'+n+'"></button>').join('');
+function clamp(v,a,b){return Math.min(b,Math.max(a,v))}
+function readHash(){const id=location.hash.slice(1);const n=scenes.findIndex(s=>s.id===id);return n<0?0:n}
+function setAuto(enabled){
+  auto=enabled;clearTimeout(timer);cueTimers.splice(0).forEach(clearTimeout);timer=0;
+  const btn=$('#auto');btn.setAttribute('aria-pressed',String(auto));
+  btn.setAttribute('aria-label',auto?'暂停自动放映':'自动放映');btn.title=auto?'暂停自动放映（A）':'自动放映（A）';
+  $('i',btn).innerHTML=icon(auto?'pause':'play');$('span',btn).textContent=auto?'暂停放映':'自动放映';
+  if(auto)armAuto();
+}
+let autoStart=0;const cueTimers=[];
+const durations=[9000,14500,14500,15500,12500,14500,15500,17500,11500];
+function armAuto(){clearTimeout(timer);cueTimers.splice(0).forEach(clearTimeout);if(!auto||panel.open||document.hidden)return;
+  autoStart=performance.now();
+  // In unattended playback the audience sees each inspection, including both LPDDR5X packages.
+  const cues={
+    1:[[0,0],[3500,1],[7300,2],[10800,3]],
+    2:[[0,0],[4500,1],[10400,2]],
+    3:[[0,0],[6400,1],[10900,2]],
+    6:[[0,0],[9200,1]],
+    7:[[0,0],[2600,1],[5100,2],[7600,3],[10500,4],[13500,5]]
+  }[index]||[];
+  const sceneIndex=index;
+  for(const [at,choice] of cues){
+    if(at===0){localChoice(choice,true);continue}
+    cueTimers.push(setTimeout(()=>{if(auto&&index===sceneIndex)localChoice(choice,true)},at));
+  }
+  if(index===4&&reduced.matches){state.heat=1;const el=$('[data-range]',currentScene);if(el)el.value=1;paint(performance.now(),true)}
+  timer=setTimeout(()=>{
+    if(index===scenes.length-1){setAuto(false);return}go(index+1,'auto')
+  },durations[index]);}
+function stopDrawing(){cancelAnimationFrame(raf);raf=0;morph=null;canvas=null;ctx=null;}
+function setupCanvas(){
+  canvas=$('canvas',currentScene);
+  if(!canvas||index===1&&state.station===3){ctx=null;return}
+  ctx=canvas.getContext('2d');lastFrame=0;paint(performance.now(),true);
+}
+function schedule(){if(!raf&&ctx&&!panel.open&&!document.hidden&&(!reduced.matches||morph))raf=requestAnimationFrame(now=>{raf=0;paint(now)})}
+function paint(now,force=false){
+  if(!ctx||!canvas||!canvas.isConnected)return;
+  if(!force&&now-lastFrame<1000/30-1){schedule();return}
+  const box=canvas.getBoundingClientRect(),w=box.width,h=box.height;
+  if(!(w>0&&h>0))return;
+  const dpr=Math.min(2,window.devicePixelRatio||1);
+  const cw=Math.round(w*dpr),ch=Math.round(h*dpr);
+  if(canvas.width!==cw||canvas.height!==ch){canvas.width=cw;canvas.height=ch}
+  ctx.setTransform(cw/w,0,0,ch/h,0,0);ctx.clearRect(0,0,w,h);
+  if(morph){
+    const u=clamp((now-morph.start)/morph.ms,0,1),e=u*u*(3-2*u);
+    state.zoom=morph.from+(morph.to-morph.from)*e;
+    const input=$('[data-range]',currentScene);if(input)input.value=state.zoom;
+    if(u>=1){morph=null;updateScaleButton()}
+  }
+  if(auto&&!reduced.matches&&(index===3||index===4)){
+    const elapsed=Math.max(0,(now-autoStart)/1000),range=$('[data-range]',currentScene);
+    if(index===3){state.tilt=.16+.60*Math.sin(elapsed*.36);if(range)range.value=state.tilt}
+    else{const u=clamp((elapsed-.6)/6,0,1);state.heat=u*u*(3-2*u);if(range)range.value=state.heat}
+  }
+  lastFrame=now;const t=reduced.matches?0:(now-origin)/1000;
+  if(index===0||index===1)CXArt.draw(ctx,index===0?'hero':stations[state.station][2],w,h,t);
+  else if(index===3)drawBallPackage(ctx,w,h,t,packages[state.pkg][0],state.tilt);
+  else if(index===4){drawThermal(ctx,w,h,t,state.heat);thermalLabels(ctx,w,h,state.heat)}
+  else if(index===7||index===8)drawFactory(ctx,w,h,t,index===7?1:state.zoom);
+  schedule();
+}
+function thermalLabels(c,w,h,open){
+  const s=Math.min(w/940,h/365),ox=w/2-480*s,oy=h/2-222*s;
+  function leader(label,x,y,left,up){
+    const sx=ox+x*s,sy=oy+y*s,dy=Math.min(up?sy-13:h-sy-14,(up?85:132)*s),tip=sy+(up?-dy:dy);
+    if(dy<12)return;
+    const dx=left?-1:1,ex=sx+dx*Math.min(w*.045,30);
+    c.save();c.globalAlpha=Math.min(1,Math.max(0,(open-.52)*8));c.lineWidth=.8;c.strokeStyle='#ddbe92';c.fillStyle='#dfcaaa';
+    c.beginPath();c.moveTo(sx,sy);c.lineTo(sx,tip);c.lineTo(ex,tip);c.stroke();
+    c.beginPath();c.arc(sx,sy,2,0,2*Math.PI);c.fill();c.textBaseline='middle';c.textAlign=left?'right':'left';
+    c.font='500 '+(w<450?10:13)+'px "PingFang SC",sans-serif';c.fillText(label,ex+4*dx,tip);c.restore();
+  }
+  leader('高导热塑封料',286,140,true,true);leader('DRAM 裸片',510,261,false,false);
+}
+function updateScaleButton(){
+  const btn=$('[data-action=scale]',currentScene);if(!btn)return;
+  btn.innerHTML=(state.zoom>.5?'回到芯片 <i data-i="left"></i>':'拉远镜头 <i data-i="right"></i>');iconize(btn);
+}
+function scaleTo(target){
+  if(index!==8)return;
+  if(reduced.matches){state.zoom=target;$('[data-range]',currentScene).value=target;updateScaleButton();paint(performance.now(),true);return}
+  morph={from:state.zoom,to:target,start:performance.now(),ms:2200};
+  schedule();
+}
+function localChoice(n,fromAuto=false){
+  const keys={1:'station',2:'route',3:'pkg',6:'budget',7:'mile'};const key=keys[index];
+  if(!key||state[key]===n)return;
+  if(!fromAuto)setAuto(false);state[key]=n;
+  const restore=!fromAuto&&document.activeElement?.matches('[data-tab]');
+  stopDrawing();currentScene.innerHTML=sceneHTML(index);iconize(currentScene);setupCanvas();
+  if(restore)$('[data-tab="'+n+'"]',currentScene)?.focus({preventScroll:true});
+}
+function passage(n,old){
+  CXCut(stage,old,n);
+  if(reduced.matches||old<0||stage.querySelector('.cx-optical-cut'))return;
+  const ray=document.createElement('div');ray.className='passage';
+  ray.setAttribute('aria-hidden','true');
+  ray.style.setProperty('--sweep-dir',n<old?'-1':'1');
+  // Traces illuminate briefly along the cut as the view changes scale.
+  let p='';for(let j=0;j<13;j++){
+    const y=8+j*7,x=8+((j*37)%59);
+    p+='<path d="M-20 '+y+' H'+x+' l4 -3 h'+(10+j%4*4)+'" opacity="'+(.23+(j%4)*.14)+'"/>';
+  }
+  ray.innerHTML='<svg viewBox="0 0 100 100" preserveAspectRatio="none"><g fill="none" stroke="currentColor" stroke-width=".14">'+p+'</g></svg>';
+  stage.append(ray);setTimeout(()=>ray.remove(),820);
+}
+function go(value,kind='manual'){
+  const n=clamp(value,0,scenes.length-1);if(n===index)return;
+  if(kind!=='auto')setAuto(false);
+  const old=index,desc=scenes[n];stopDrawing();index=n;origin=performance.now();
+  if(n===8)state.zoom=0;
+  stage.querySelectorAll('.outgoing,.passage').forEach(x=>x.remove());
+  if(currentScene){const prior=currentScene;prior.inert=true;prior.setAttribute('aria-hidden','true');prior.classList.remove('enter');prior.classList.add('outgoing');setTimeout(()=>prior.remove(),380)}
+  show.dataset.theme=desc.theme;
+  const el=document.createElement('section');el.className='scene '+sceneClasses[n]+' enter'+(n<old?' back':'');el.dataset.scene=desc.id;
+  el.setAttribute('aria-label',desc.title);el.innerHTML=sceneHTML(n);stage.append(el);currentScene=el;if(soundEnabled&&old>=0)CXSound.cue(n);iconize(el);setupCanvas();passage(n,old);
+  $('#current').textContent=pads(n+1);$('#total').textContent=pads(scenes.length);$('#sectionName').textContent=desc.label;
+  [...scrub.children].forEach((b,k)=>{b.classList.toggle('past',k<n);if(k===n)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')});
+  arrows.prev.disabled=n===0;arrows.next.disabled=n===scenes.length-1;
+  $('#announce').textContent='第 '+(n+1)+' 幕，共 '+scenes.length+' 幕。'+desc.title;
+  document.title=desc.title+'｜长鑫存储后道年度观察';
+  if(kind!=='hash'&&location.hash.slice(1)!==desc.id){
+    const url='#'+desc.id;
+    try{if(old<0)history.replaceState(null,'',url);else history.pushState(null,'',url)}catch{location.hash=url}
+  }
+  if(kind==='auto'){armAuto();if(n===8)scaleTo(1)}
+}
+function openPanel(type){
+  if(panel.open)return;
+  setAuto(false);cancelAnimationFrame(raf);raf=0;focusBack=document.activeElement;
+  const desc=scenes[index];
+  const toc=type==='toc';$('#panelKind').textContent=toc?'目录':'讲稿与出处';
+  $('#dialogBody').innerHTML=toc?'<h2 id="panelTitle">九幕年度观察</h2><div class="toclist">'+scenes.map((s,n)=>'<button data-jump="'+n+'" '+(n===index?'aria-current="page"':'')+'><small>'+pads(n+1)+'</small>'+s.title+'<em>'+s.label+'</em></button>').join('')+'</div><p class="keys">← → 翻页　F 全屏　A 自动放映　S 音效　N 讲稿　M 目录</p>':'<h2 id="panelTitle">'+desc.title+'</h2><p>'+desc.notes+'</p><h3>本幕原始资料</h3><ul>'+desc.sources.map(key=>'<li><a target="_blank" rel="noopener noreferrer" href="'+primary[key][1]+'">'+primary[key][0]+' ↗</a></li>').join('')+'</ul>';
+  panel.setAttribute('aria-labelledby','panelTitle');panel.showModal();panel.scrollTop=0;$('#close').focus();
+}
+panel.addEventListener('close',()=>{if(focusBack&&focusBack.isConnected)focusBack.focus({preventScroll:true});else stage.focus({preventScroll:true});if(ctx)paint(performance.now(),true)});
+panel.addEventListener('click',e=>{
+  const jump=e.target.closest('[data-jump]');if(jump){focusBack=stage;panel.close();go(Number(jump.dataset.jump));stage.focus({preventScroll:true});return}
+  if(e.target===panel){const r=panel.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)panel.close()}
+});
+$('#close').onclick=()=>panel.close();$('#toc').onclick=()=>openPanel('toc');$('#notes').onclick=()=>openPanel('notes');
+function toggleAuto(){if(!auto&&index===scenes.length-1)go(0);setAuto(!auto)}
+$('#auto').onclick=toggleAuto;arrows.prev.onclick=()=>go(index-1);arrows.next.onclick=()=>go(index+1);
+scrub.onclick=e=>{const btn=e.target.closest('[data-jump]');if(btn)go(Number(btn.dataset.jump))};
+async function fullscreen(){
+  try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}
+  catch{$('#announce').textContent='此浏览器未启用网页全屏，可使用浏览器的全屏菜单。';$('#full').title='可使用浏览器的全屏菜单'}
+}
+if(!document.fullscreenEnabled)$('#full').hidden=true;
+$('#full').onclick=fullscreen;document.addEventListener('fullscreenchange',()=>{const enabled=Boolean(document.fullscreenElement);$('#full i').innerHTML=icon(enabled?'small':'full');$('#full').setAttribute('aria-label',enabled?'退出全屏':'全屏');$('#full').title=enabled?'退出全屏（F）':'全屏（F）';});
+stage.addEventListener('click',e=>{
+  const choice=e.target.closest('[data-tab]');if(choice){localChoice(Number(choice.dataset.tab));return}
+  const action=e.target.closest('[data-action]')?.dataset.action;
+  if(action==='next')go(index+1);
+  if(action==='restart')go(0);
+  if(action==='scale'){setAuto(false);scaleTo((morph?morph.to:state.zoom)>.5?0:1)}
+});
+stage.addEventListener('input',e=>{
+  if(!e.target.matches('[data-range]'))return;
+  setAuto(false);morph=null;const val=Number(e.target.value);
+  if(index===3)state.tilt=val;else if(index===4)state.heat=val;else if(index===8){state.zoom=val;updateScaleButton()}
+  paint(performance.now(),true);
+});
+let pointer=null;
+stage.addEventListener('pointerdown',e=>{
+  if(e.button!==0||e.target.closest('button,input,a,label'))return;
+  const model=index===3&&e.target.closest('.artbox');
+  if(!model&&e.pointerType==='mouse')return;
+  pointer={id:e.pointerId,x:e.clientX,y:e.clientY,tilt:state.tilt,model:Boolean(model)};
+  if(model)e.target.setPointerCapture(e.pointerId);
+});
+stage.addEventListener('pointermove',e=>{
+  if(!pointer?.model||e.pointerId!==pointer.id)return;
+  const dx=e.clientX-pointer.x;
+  if(Math.abs(dx)>3)setAuto(false);
+  state.tilt=clamp(pointer.tilt+dx/Math.max(115,canvas.clientWidth*.38),-1,1);
+  $('[data-range]',currentScene).value=state.tilt;paint(performance.now(),true);
+});
+stage.addEventListener('pointerup',e=>{
+  if(!pointer||pointer.id!==e.pointerId)return;const dx=e.clientX-pointer.x,dy=e.clientY-pointer.y;
+  if(!pointer.model&&Math.abs(dx)>52&&Math.abs(dx)>Math.abs(dy)*1.6)go(index+(dx<0?1:-1));pointer=null;
+});
+stage.addEventListener('pointercancel',()=>pointer=null);
+document.addEventListener('keydown',e=>{
+  if(e.altKey||e.metaKey||e.ctrlKey||e.isComposing)return;
+  const key=e.key.toLowerCase();
+  if(panel.open){if((key==='n'&&$('#panelKind').textContent==='讲稿与出处')||(key==='m'&&$('#panelKind').textContent==='目录'))panel.close();return}
+  if(e.target.matches('input')){if(key==='escape')e.target.blur();return}
+  if(key===' '&&e.target.closest('button,a'))return;
+  let action;
+  if(['arrowright','pagedown',' '].includes(key))action=()=>go(index+1);
+  else if(['arrowleft','pageup'].includes(key))action=()=>go(index-1);
+  else action={home:()=>go(0),end:()=>go(scenes.length-1),a:toggleAuto,s:toggleSound,f:fullscreen,n:()=>openPanel('notes'),m:()=>openPanel('toc')}[key];
+  if(action){e.preventDefault();action()}
+});
+window.addEventListener('hashchange',()=>go(readHash(),'hash'));
+window.addEventListener('resize',()=>{if(ctx)paint(performance.now(),true)});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){setAuto(false);cancelAnimationFrame(raf);raf=0}else if(ctx)paint(performance.now(),true)});
+reduced.addEventListener('change',()=>{if(ctx)paint(performance.now(),true)});
+const soundBtn=$('#sound');let soundEnabled=false,soundPending=false;
+async function toggleSound(){
+  if(soundPending)return;
+  if(soundEnabled){CXSound.disable();soundEnabled=false}
+  else{soundPending=true;try{soundEnabled=await CXSound.enable()}catch{soundEnabled=false}finally{soundPending=false}}
+  soundBtn.setAttribute('aria-pressed',String(soundEnabled));const label=soundEnabled?'关闭转场音效':'开启转场音效';
+  soundBtn.setAttribute('aria-label',label);soundBtn.title=label+'（S）';$('i',soundBtn).innerHTML=icon(soundEnabled?'sound':'mute');
+  if(soundEnabled)CXSound.cue(index);
+}
+soundBtn.addEventListener('click',toggleSound);
+
+iconize();go(readHash(),'hash');
+
+</script>
+</body></html>
